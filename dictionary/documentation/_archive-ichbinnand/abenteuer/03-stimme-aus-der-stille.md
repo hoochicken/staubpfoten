@@ -55,11 +55,11 @@
 
 ##%##python -m pip show mkdocs-include-markdown-plugin "../_archive-ichbinnand/welt/karten/bromsal-und-umgebung.md" %}
 
-### Wehrerziehungslager und Umgebung
+### Wehrertüchtigungslager und Umgebung
 
 ##%##include-markdown "../_archive-ichbinnand/welt/karten/wehr-erziehungs-lager-und-umgebung.md" %}
 
-### Wehrerziehungslager und Alter Raumhafen
+### Wehrertüchtigungslager und Alter Raumhafen
 
 ##%##include-markdown "../_archive-ichbinnand/welt/karten/wehrerziehungslager-und-alter-raumhafen.md" %}
 

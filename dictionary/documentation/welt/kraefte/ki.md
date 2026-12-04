@@ -266,7 +266,7 @@ heisst Ubika) kommunizieren, das damals den Mars besiedelt hat. Die Marser wisse
 
 **4. Spitze – der Himmelspunkt (1.000 m)**
 
-* Sensorenspeer / Zephirstachel:
+* Sensorenspeer / Zephyrstachel:
 * Ein dünner, nadelartiger Turmaufsatz mit Sensoren, Wetterfühlern und Leitsendern.
 * Manche behaupten, man könne von dort aus das "Atemlicht des Mars" sehen.
 

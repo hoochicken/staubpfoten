@@ -10,7 +10,7 @@
 * **Eichberg** und "**Mildberg**
     * höhere Erhebung zwischen Bromsal und Untergromb
     * Mildberger Tempel auf Spitze des Mildbergs
-* **XWel** - Wehrerziehungslager
+* **XWel** - Wehrertüchtigungslager
 * **Tunnel**
     * zwischen Bromsal und Haidenhain
     * dunkel
@@ -38,7 +38,7 @@
 – Dunkel, lebensfeindlich, stark bromverseucht
 – Heimat von Raummolchen und Flittermolchen
 
-**4.Wehrerziehungslager (WEL)**
+**4.Wehrertüchtigungslager (WEL)**
 – Ausbildungsstätte der MZ-Kadetten
 – Befindet sich auf Gelände eines alten Raumhafens
 – Ausstattung:
@@ -55,9 +55,9 @@
 – Ort zur Aufbahrung Verstorbener
 – Beispiel: Tante Mary nach Angriff auf Bromsal
 
-## Wehrerziehungslager und Umgebung
+## Wehrertüchtigungslager und Umgebung
 
-![Karte des Wehrerziehungslagers und Umgebung](_images/karten/wehr-erziehungs-lager-und-umgebung.png)
+![Karte des Wehrertüchtigungslagers und Umgebung](_images/karten/wehr-erziehungs-lager-und-umgebung.png)
 
 * **Wehrerzieungslager**: grosses Gelände auf Teilen des ehemaligen Raumhafens
 * **Bauernhöfe** (in südlicher Richtung)
@@ -65,7 +65,7 @@
     * Hof von Brul Eryns Eltern: Hellgelber Anbau an einem alten Frachtcontainer. In den Fenstern hängen blaue Tücher. Zwei klapprige Drohnen kreisen über kleinen Tiergehegen aus Netzstoff. Die Erde hier ist heller, fast sandweiss – ungewöhnlich für die Gegend.
 * **Plötzenweide** (in südlicher Richtung): Ein flacher Krater mit grün-grauen Futterstreifen. Die Plötzen sind plump und kuhartig, mit schimmernden Häuten in Violett, Beige oder Hellblau. Ihr Sekret tropft in tiefe Auffangschalen aus gebürstetem Stahl. In der Ferne stehen Windtürme, die surren wie Insekten.
 
-🛡️ Wehrerziehungslager (WEL)
+🛡️ Wehrertüchtigungslager (WEL)
 
 – Gelegen auf altem Raumhafen-Areal
 – Ausbildungsort der MZ-Kadetten
@@ -88,9 +88,9 @@ Umliegende Bauernhöfe:
 
 - z. B. Hof von Brul Eryn oder Krop Orbs Eltern
 
-## Wehrerziehungslager und Alter Raumhafen
+## Wehrertüchtigungslager und Alter Raumhafen
 
-![Karte des Wehrerziehungslagers und Alter Raumhafen](_images/karten/wehrerziehungslager-und-alter-raumhafen.png)
+![Karte des Wehrertüchtigungslagers und Alter Raumhafen](_images/karten/wehrerziehungslager-und-alter-raumhafen.png)
 
 * **Exerzierplatz**: Ein staubiger, ockerfarbener Platz mit aufgesprungenem Boden. Weisse Kreidelinien markieren Marschwege. Rote Fähnchen flattern an krummen Metallpfählen. In der Ferne glühen rostige Lautsprecher im grellen Sonnenlicht.
 * **Modularfaust mit Nachtigallerator (HR-Port)**: Graublauer Kuppelbau mit leuchtenden Sensorstreifen in Orange. Der Nachtigallerator brummt leise – wie ein schnarchender Vogel. Zwei Hebrobotos stehen am Port:

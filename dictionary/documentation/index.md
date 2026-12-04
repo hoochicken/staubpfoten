@@ -11,7 +11,7 @@ Hab Spaß auf dem Mars! Erlebe Gefahren und Abenteuer – und finde heraus, wie 
 
 1. Du bist eine Katze auf zwei Beinen – eine Felin.
 2. Du lebst auf dem Mars. Seine Atmosphäre ist giftig, deshalb brauchst du einen Schutzanzug.
-3. Der Marsianische Zephir herrscht über den Mars. Er ist wahnsinnig und hat einen Krieg angezettelt.
+3. Der Marsianische Zephyr herrscht über den Mars. Er ist wahnsinnig und hat einen Krieg angezettelt.
 4. Du bist zwangsweise Mitglied der MZ-Kadettschaft. Dort sollst du zu einem ordentlichen, wehrfähigen Soldaten erzogen werden.
 5. Irgendwann merkst du, dass das alles kein Spiel ist. Was wirst du tun?
 

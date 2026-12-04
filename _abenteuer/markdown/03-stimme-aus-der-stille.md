@@ -55,11 +55,11 @@
 
 ##%## include-markdown "../welt/karten/bromsal-und-umgebung.md" %}
 
-### Wehrerziehungslager und Umgebung
+### Wehrertüchtigungslager und Umgebung
 
 {%include-markdown "../welt/karten/wehr-erziehungs-lager-und-umgebung.md" %}
 
-### Wehrerziehungslager und Alter Raumhafen
+### Wehrertüchtigungslager und Alter Raumhafen
 
 {%include-markdown "../welt/karten/wehrerziehungslager-und-alter-raumhafen.md" %}
 

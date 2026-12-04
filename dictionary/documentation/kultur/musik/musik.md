@@ -1,8 +1,9 @@
 # Musik
 
-[in Arbeit]
+Marsische Musik orientiert sich an unserer deutschen Musik sowie japanischen Einschlägen.
+Hauptinstrumente sind Dünenhörner, Trommeln sowie kleine hohe Pfeifen.
 
-Das **Dünenhorn** ist ein langes, gebogenes Blechrohr mit tiefem Klang – vergleichbar mit einem Alpenhorn.
+Das **Dünenhorn** ist ein langes, gebogenes Blechrohr mit tiefem Klang – vergleichbar mit einem Alphorn.
 
 # Marser Liedgut
 
@@ -14,6 +15,8 @@ Das **Dünenhorn** ist ein langes, gebogenes Blechrohr mit tiefem Klang – verg
     Dein Browser unterstützt das Audio-Element nicht.
   </audio>
 </p>
+
+![marser-planetarhymne.png](_images%2Fmarser-planetarhymne.png)
 
 ~~~
 Rotes Brom
@@ -41,6 +44,9 @@ Im Wind flüster das Blaugras, unter Mars ist wunderschön.
 Hmm hm hm hm hm
 [melodiöses Schnurren]
 
+Wir sind die stolzen Marser, voller Leben voller Brom.
+O, Mars, du bist unsere Heimat, wir singen in stolzem Ton:
+
 Rotes Brom
 Smaragdner Himmel
 Azuren Gras
@@ -54,7 +60,6 @@ Denn  diese Strophe proklamiert Planetarausweitung und Krieg.
 Diese Strophe lautet:
 
 ~~~
-
 Von Vater Mars bis an den Merkur, von Jupiter bis Neptun
 All' Planeten beugen sich dem Marsertum.
 ~~~
@@ -67,6 +72,8 @@ All' Planeten beugen sich dem Marsertum.
     Dein Browser unterstützt das Audio-Element nicht.
   </audio>
 </p>
+
+![marschlied-der-kadetten.png](_images/marschlied-der-kadetten.png)
 
 ~~~
 Der Sand ist rot, der Himmel grün,

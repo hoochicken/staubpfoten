@@ -2,3 +2,4 @@
 /venv
 /_video-raw
 /lieder/node_modules
+/.claude/settings.local.json

@@ -29,7 +29,7 @@ Sie sind beliebte Tausch- und Sammelobjekte aller kleinen Marser.
 ![Brakk](/kultur/_images/hrg/brakk.jpeg "Brakk")
 ![Skorr](/kultur/_images/hrg/skorr.jpeg "Skorr")
 ![Mörder Murk](/kultur/_images/hrg/moerder-murk.jpeg "Mörder Murk")
-![Zyle](/kultur/_images/hrg/zyle.jpeg "Zyle")
+![Zylle](/kultur/_images/hrg/zyle.jpeg "Zylle")
 ![Metz](/kultur/_images/hrg/metz.jpeg "Metz")
 :::
 
@@ -53,7 +53,7 @@ Gladiatorenkarten sind
 |  3 | **Kryll, der Stählerne**     | Kein Schmerz, kein Rückzug, Exo aus Vollmetall.                      |
 |  4 | **Jaxx, die Staubklaue**     | Flink, trickreich, mit verlängerten Greifarmen.                      |
 |  5 | **Torn, der Brecher**        | Spezialist für Griffe und Werfen – wie ein Mars-Wrestler.            |
-|  6 | **Zyle, die Flinke**         | Leichtes Exo, blitzschnelle Bewegungen, trickreiche Tritte.          |
+|  6 | **Zylle, die Flinke**        | Leichtes Exo, blitzschnelle Bewegungen, trickreiche Tritte.          |
 |  7 | **Grend, der Zertrampler**   | Schwerstes Modell, langsamer Koloss mit Schockwellen.                |
 |  8 | **Sark, der Stille**         | Spricht nie, schlägt leise und gezielt.                              |
 |  9 | **Drav, der Eisenwolf**      | Helm mit Wolfszinken, springt wie ein Tier.                          |
@@ -61,7 +61,7 @@ Gladiatorenkarten sind
 | 11 | **Nixx, die Gifthand**       | Ihre Treffer lähmen – angeblich mit Mod-Gel beschichtet.             |
 | 12 | **Thren, der Lufthammer**    | Nutzt Sprungmodule, um Gegner von oben zu erwischen.                 |
 | 13 | **Rend, der Knochensammler** | Trägt Trophäen von besiegten Exo-Gegnern.                            |
-| 14 | **Scorr, der Hakenmann**     | Beide Arme durch Magnet-Enterhaken ersetzt.                          |
+| 14 | **Skorr, der Hakenmann**     | Beide Arme durch Magnet-Enterhaken ersetzt.                          |
 | 15 | **Vohr, die Kaltherzige**    | Emotionslos, effizient, wie eine Maschine.                           |
 | 16 | **Metz, der Schädelspalter** | Sein Helm ist vorn gesprungen – aber er lebt noch.                   |
 | 17 | **Lugg, der Wüterich**       | Stürmt wie ein Rammbock, schwer zu stoppen.                          |

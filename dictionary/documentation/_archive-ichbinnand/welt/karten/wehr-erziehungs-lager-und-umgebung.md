@@ -1,4 +1,4 @@
-![Karte des Wehrerziehungslagers und Umgebung](../../_images/_maps/wehr-erziehungs-lager-und-umgebung.png)
+![Karte des Wehrertüchtigungslagers und Umgebung](../../_images/_maps/wehr-erziehungs-lager-und-umgebung.png)
 
 * **Wehrerzieungslager**: grosses Gelände auf Teilen des ehemaligen Raumhafens
 * **Bauernhöfe** (in südlicher Richtung)

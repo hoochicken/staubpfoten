@@ -6,7 +6,7 @@
 * **Eichberg** und "**Mildberg**
     * höhere Erhebung zwischen Bromsal und Untergromb
     * Mildberger Tempel auf Spitze des Mildbergs
-* **XWel** - Wehrerziehungslager
+* **XWel** - Wehrertüchtigungslager
 * **Tunnel**
     * zwischen Bromsal und Haidenhain
     * dunkel

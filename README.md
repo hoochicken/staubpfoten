@@ -1,20 +1,68 @@
-# Staubpfoten - das Rollenspiel
+# Staubpfoten – das Rollenspiel
 
-## Github pages 
+Ein deutschsprachiges Pen-&-Paper-Rollenspiel auf dem Mars, 2045.
+Ihr spielt **Marser** – Katzenwesen auf zwei Beinen im Schutzanzug –, die zwangsweise in die
+**MZ-Kadettschaft** des wahnsinnigen Marsianischen Zephyrs eingezogen werden. Irgendwann merkt
+ihr, dass das alles kein Spiel ist.
+
+- Regelwerk online: <https://regelwerk.staubpfoten.de>
+- Repository: <https://github.com/hoochicken/staubpfoten>
+
+## Inhalt
+
+| Ordner | Inhalt |
+|---|---|
+| `dictionary/` | Regelwerk & Weltbeschreibung (MkDocs Material) – die maßgebliche Quelle |
+| `_abenteuer/` | Abenteuer und Kampagne (`.odt` + Markdown) |
+| `_schnellstarter/` | Schnellstarter-Heft (A5, Affinity) |
+| `_trailer/` | Trailer: Einstellungsbilder, Musikprojekte |
+| `lieder/` | Lieder und ABCjs-Notensatz-Editor |
+| `_apps/` | Staubpfoten Dungeon Crawler (Web-App) |
+| `_plugins-create/` | Eigene MkDocs-Plugins (Würfel, Galerie) |
+| `NAND_MASTER_UEBERGABEPROMPT.md` | Verbindlicher Stil-Prompt für Bild-KIs |
+| `CLAUDE.md` | Projektwissen für Claude Code; Skills unter `.claude/skills/` |
+
+## Regelwerk lokal ansehen
 
 ~~~shell
-# in pycharm
-git add .
-git commit -m "change description"
-git push
 cd dictionary
-# mkdocs gh-deploy -d dictionary
-mkdocs gh-deploy 
-dictionary #-d dictionary
+docker compose up          # http://localhost:8000
 ~~~
 
-<https://hoochicken.github.io/staubpfoten/index>
-<http://127.0.0.1:9098>
+Ohne Docker:
+
+~~~shell
+py -m pip install mkdocs mkdocs-material mkdocs-include-markdown-plugin markdown-include
+py -m mkdocs serve
+~~~
+
+Alternativ der PHP/Apache-Container im Hauptordner (`docker compose up`) – liefert
+`dictionary/site` auf <http://127.0.0.1:9098> aus.
+
+## Veröffentlichen (GitHub Pages)
+
+~~~shell
+git add .
+git commit -m "feat (bereich) beschreibung"
+git push
+cd dictionary
+mkdocs gh-deploy
+~~~
+
+Falls GitHub Pages die eigene Domain verliert: unter *Settings → Pages* die Custom Domain
+`regelwerk.staubpfoten.de` neu eintragen (siehe `dictionary/documentation/CNAME`).
+
+## Markdown einbinden
+
+- Plugin: <https://github.com/mondeja/mkdocs-include-markdown-plugin>, konfiguriert in `mkdocs.yml`
+- Relative Pfade: `{%include-markdown "../welt/karten/bromsal-und-umgebung.md" %}`
+- Neue Seiten in `nav:` der `dictionary/mkdocs.yml` eintragen.
+
+## Ideen
+
+- Slides: <https://www.piwheels.org/project/mkdocs-slides/>
+
+## Python / MkDocs einrichten (Dictionary bauen)
 
 ~~~shell
 python get-pip.py
@@ -42,17 +90,10 @@ py -m mkdocs build
 py -m mkdocs serve
 ~~~
 
-## github pages loses focis
+Deploy aus PyCharm:
 
-* go to: https://github.com/hoochicken/nand-rpg/settings/pages 
-* Renew Custom domain with `rpg.ichbinnand.de`
-
-## import markdown files
-
-* Plugin https://github.com/mondeja/mkdocs-include-markdown-plugin
-* config in mkdocs.yml
-* user relative path in following tag `{%include-markdown "../welt/karten/bromsal-und-umgebung.md" %}`
-
-## Slider ??
-
-* https://www.piwheels.org/project/mkdocs-slides/
+~~~shell
+cd dictionary
+# mkdocs gh-deploy -d dictionary
+mkdocs gh-deploy
+~~~

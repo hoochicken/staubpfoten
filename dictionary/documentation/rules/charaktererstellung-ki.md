@@ -77,7 +77,7 @@ Beispiel:
 ## 6. Fähigkeiten (Proben-Erleichterung)
 
 Dein Charakter hat – wie wir auch – bestimmte Fähigkeiten, aber auch Dinge, die ihm das Leben schwer machen.
-Du kannst zwischen drei und max. fünf Fähigkeiten für deinen Charakter selbst wählen. Du könntest zum Beispiel Fahrzeugsteuerung, Sicheres Auftreten und Staubschatten haben. Du kennst dich also mit Maschinen aus, andere mögen dich auf den ersten Blick, und du kannst dich gut verstecken.
+Du kannst **drei Fähigkeiten** für deinen Charakter selbst wählen. Du könntest zum Beispiel **Präzisionssteuerung (3)**, **Schnelle Analyse (2)** und **Selbstreparatur (1)** haben. Du arbeitest also sehr genau, erfasst Situationen blitzschnell und kannst kleine Schäden an dir selbst beheben.
 
 **🛠️ Technik**
 
@@ -87,7 +87,7 @@ Du kannst zwischen drei und max. fünf Fähigkeiten für deinen Charakter selbst
 
 **🧠 Intelligenz & Persönlichkeit**
 
-- Großer Speicher – 3
+- Grosser Speicher – 3
 - Stabiler Persönlichkeitsriegel – 2
 - Schnelle Analyse – 2
 - Multitasking-Kern – 2
@@ -105,16 +105,11 @@ Du kannst zwischen drei und max. fünf Fähigkeiten für deinen Charakter selbst
 
 - Rennbooster – 2
 
-## 7. Einschränkungen
+## 7. Einschränkungen (Proben-Erschwernis)
 
-Suche dir mindestens 3 Einschränkungen in derselben Wertigkeit aus, wie Du gute Eigenschaften hast.
+Du hast auch Einschränkungen. Jeder Charakter muss zu Beginn **mindestens drei** davon auswählen. Die **Summe der Einschränkungswerte** muss mindestens so hoch sein wie die deiner gewählten Fähigkeiten. Achte darauf, dass sich Fähigkeiten und Einschränkungen nicht gegenseitig ausschliessen. (Es ergibt keinen Sinn, „Selbstreparatur“ mit einem Defekt zu kombinieren, den man nie reparieren kann.)
 
-**Beispiel**: Dein Charakter hat Fahrzeugsteuerung (3), Signalgeber (2) und Lautlos bewegen (2) => also insgesamt gute
-Eigenschaften mit einer Wertigkeit von 3+2+2 = 7
-
-Also wählst du Schwache Nachtsicht (1), Blind auf einem Auge und Lichtempfindlichkeit (3) und Künstliches Bein (3), also 1+3+3 = 7
-
-Statt zu wählen kannst du auch einfach mit 2 W6 würfeln. Ggf. musst du ein bisschen anpassen, weil ich manche guten Eigenschaften und Einschränkungen einander ausschliessn, z. B.Lautlos bewegen und Lärmverursacher.
+**Beispiel**: Dein Charakter hat Präzisionssteuerung (3), Schnelle Analyse (2) und Selbstreparatur (1) => also insgesamt drei Fähigkeiten mit einer Wertigkeit von 3 + 2 + 1 = **6**. Also wählst du **Veraltete Software (1), Überhitzung (2) und Signalanfällig (3)**; damit ergibt sich 1 + 2 + 3 = **6**.
 
 **⚠️ Kleine Einschr. (1 Pkt)**
 
@@ -164,12 +159,12 @@ Das führt dann zu überraschenden Wendungen in Abenteuern.
 4. Vronis Schraube – Eine bestimmte Schraube wurde gestohlen. Die KI ist überzeugt, dass sie zu ihr gehört.
 5. Drei Sekunden Ruhm – Die KI möchte einmal von einem Marser gelobt werden. Das erweist sich als erstaunlich schwierig.
 6. Der perfekte Witz – Die KI hat beschlossen, einen Witz zu erzählen. Sie darf erst aufhören, wenn jemand wirklich lacht.
-7. Nicht wegwerfen! – Die KI findet ein kaputtes Gerät und beschließt, es zu reparieren. Niemand weiß, was das Gerät eigentlich einmal war.
-8. Das Rätsel der Socke – Eine einzelne Socke liegt mitten auf der Straße. Die KI entwickelt eine komplette Theorie darüber.
+7. Nicht wegwerfen! – Die KI findet ein kaputtes Gerät und beschliesst, es zu reparieren. Niemand weiss, was das Gerät eigentlich einmal war.
+8. Das Rätsel der Socke – Eine einzelne Socke liegt mitten auf der Strasse. Die KI entwickelt eine komplette Theorie darüber.
 9. Falscher Besitzer – Die KI glaubt, dass ein bestimmter Marser ihr Besitzer ist. Der Marser sieht das allerdings anders.
 10. Die geheime Kiste – Die KI muss unbedingt herausfinden, was sich in einer verschlossenen Kiste befindet. Der Inhalt ist völlig belanglos.
 11. Angst vor Brumsen – Die KI hat irgendwo gelernt, dass Brumsen gefährlich sind. Jetzt versucht sie, ihnen aus dem Weg zu gehen.
-12. Der große Geschmackstest – Die KI möchte herausfinden, welches Essen „das beste“ ist. Dafür muss sie möglichst viele Dinge probieren.
+12. Der grosse Geschmackstest – Die KI möchte herausfinden, welches Essen „das beste“ ist. Dafür muss sie möglichst viele Dinge probieren.
 13. Zeitmaschine kaputt – Eine Zeitmaschine steht herum und blinkt. Die KI möchte unbedingt herausfinden, warum.
 14. Ordnung muss sein – Die KI beginnt, einen völlig chaotischen Raum aufzuräumen. Die Bewohner versuchen verzweifelt, sie davon abzuhalten.
 15. Das verbotene Wort – Die KI hat erfahren, dass ein bestimmtes Wort verboten ist. Jetzt will sie unbedingt wissen, warum.

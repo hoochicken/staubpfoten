@@ -1,4 +1,4 @@
-# Wehrerziehungslager
+# Wehrertüchtigungslager
 
 ## Abenteuer - Walk-through
 

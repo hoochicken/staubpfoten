@@ -14,7 +14,7 @@ Als ein Scherben Gottes vor Nand auf den Boden fällt, zieht es Gott zu Nand, da
 
 Brim ist ein Leitmotiv und Handlungs-Kondensator sowie -Element. Hier eine Übersicht:
 
-* **Bromvorkommen auf dem Mars**: 
+* **Bromvorkommen auf dem Mars**:
     * die rote Farbe des Mars stammt vom Brom. Es ist überall, geht im Bromsturz darnieder
     * das grösste Bromvirkommen des Sonnensystems befindet sich auf dem Mars, im Mare Rubrum
     * das Brom wird von der Oberfläche Gottes aufgesogen (der Gott wurde aus seiner Dimension vertrieben durch die Unwahrscheinlichkeitsbombe)
@@ -22,7 +22,7 @@ Brim ist ein Leitmotiv und Handlungs-Kondensator sowie -Element. Hier eine Über
 * **Brombeere**: wächst überall auf dem Mars, die wie eine Person geformte Wurzel zieht das Brom aus dem Boden und reichert es in ihren schwarz-roten Beeten an; die Pflanze wird als giftiger Zierstrauch in Gärten und Parks gepflanzt, aus ihr wird auch das Käfergiftmittel gewonnen
 * **Brometten** und **Bromierrohr** werden ab 2050 gerne geraucht, erinnert an die alte Zeit VOR der Bombe
 * **Gottes Oberfläche** benötigt Brom, um Wunder wirken bzw. Macht ausüben zu können, zur:
-    * Zeitverschiebung 
+    * Zeitverschiebung
     * Teleportation
     * Gegenwartsbrechung = Änderung der Wirklichkeit
 * **Raummolche** sind Parasiten Gottes, sie filtern über ihre Kiemen Brom aus und könnemn daher teleportieren und zeitverschieben und gegenwartbrechen; diese Wesen kommen über Dimensionsrisse in unsere Welt, s. Neithbaustelle und Unwahrscheinlichkeitsbombe
@@ -61,7 +61,7 @@ Marse / Feline vertragen kein Brom. Daher tragen sie Anzüge mut Filter. Wer zu 
 Nand erkrankt mehrmals an Bromismus
 
 * Ventilfehlfunktion im Lt-Tunnel
-* Brompfütze im Wehrerziehungslager
+* Brompfütze im Wehrertüchtigungslager
 * Raumhafen nach Filter-Diebstahl
 * NICHT Pilzlager-Ausräumen, da hat er due Scherbe schon
 

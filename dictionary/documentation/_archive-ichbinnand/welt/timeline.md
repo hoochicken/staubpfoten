@@ -58,7 +58,7 @@ vollkommen entsetzt über die Zustande auf dem Mars.
 
 Nur "richtiges" Leben ist erlaubt. KI ist Häresie und daher verboten. Die Glaubensrichtung greift schnell um sich und
 die orangekatholische Gruppierung stellt eine Truppe auf die Beine, welche KI mit Hass und Nachdruck verfolgt. Dies
-gipfelt in der Machtergreifung des sogenannten Marsianischen Zephirs und dem Zweiten Interplanetarischen Krieg.
+gipfelt in der Machtergreifung des sogenannten Marsianischen Zephyrs und dem Zweiten Interplanetarischen Krieg.
 
 ## 2012 Erster Planetarischer Krieg
 
@@ -69,14 +69,14 @@ Gebiets- beziehungsweise Planetenstreitigkeiten durch die neue Spezies der Barbe
 
 Die Planeten werden verteilt und ein Nichtangriffspakt geschlossen. DIe Barben bekommen einzig und allein Neith.
 
-## 2033 Machtergreifung Marsianischer Zephir
+## 2033 Machtergreifung Marsianischer Zephyr
 
 – Nationalistischer Politiker kommt an die Macht
 – Beginn systematischer Verfolgung und Internierung der KI
 – Aufbau der MZ-Kadetten für ideologische Schulung Jugendlicher
 – KI-Fabriken stillgelegt, Persönlichkeitsrechte aufgehoben
 
-Ein Politiker, der als Marsianischer Zephir bezeichnet wird, kommt an die Macht. Er verspricht den Marsern ein besseres
+Ein Politiker, der als Marsianischer Zephyr bezeichnet wird, kommt an die Macht. Er verspricht den Marsern ein besseres
 Leben unter marsianischer Herrschaft. Denn der Marsiaischen Verherrschaft würden die Ressourcen im Sonnensystem
 zustehen. Bereits jugendliche Marser werden in Jugendgruppen indoktriniert bei den sogenannten MZ-Kadetten.
 
@@ -90,7 +90,7 @@ entpersonalisiert oder komplett zerstört.
 – Beteiligung fast aller Sonnensystem-Planeten
 – Barben von Proxima Centauri treten ebenfalls ein
 
-Der Marsianische Zephir fingiert einen terranen? Angriff auf den Mars. Im weiteren Verlauf werden immer mehr Planeten
+Der Marsianische Zephyr fingiert einen terranen? Angriff auf den Mars. Im weiteren Verlauf werden immer mehr Planeten
 mit in den Konflikt hineingezogen, bis das ganze Sonnenystem daran beteiligt ist - und sogar dieBarben von Proxima
 Zentauri.
 

@@ -1,4 +1,3 @@
-
 {
   "name": "abcjs-music-studio",
   "version": "1.0.0",
@@ -7,7 +6,8 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "preview": "vite preview --host 0.0.0.0"
+    "preview": "vite preview --host 0.0.0.0",
+    "midi": "node scripts/abc2midi.mjs notes/*.js"
   },
   "dependencies": {
     "abcjs": "6.7.2"

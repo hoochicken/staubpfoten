@@ -22,11 +22,12 @@
 ![Marser-Arten](/welt/_images/marser/marser-arten-tafel-9.jpeg "Marser-Arten")
 :::
 
-Bevor dein Abenteuer beginnt, erschaffst du deinen eigenen Marser-Kadetten. Du brauchst dazu nur einen Stift, den Charakterbogen und einen sechsseitigen Würfel (W6).
+Bevor dein Abenteuer beginnt, erschaffst du deinen eigenen Marser-Kadetten. Du brauchst dazu nur einen Stift, den Charakterbogen, zwei sechsseitige Würfel (2W6) und für die Gladiatorenkarten einen zwanzigseitigen Würfel (1W20).
 
 ## 1. Name & Handzeichen
 
-Jeder Marser hat einen Rufnamen (Vor- und Nachname) – und zusätzlich ein Handzeichen. Denn draussen im Anzug kann man kaum reden. Es ist also ein Gebärdenname, also ein Handzeichen, wie es gehörlose Menschen benutzen.
+Jeder Marser hat einen Vor- und Nachnamen. Zusätzlich besitzt er einen **Gebärdennamen** – ein persönliches Handzeichen, mit dem ihn andere ansprechen können. Das ist besonders draussen im Schutzanzug wichtig. Denn dort verständigen sich die Kadetten mit Gebärden. Auch gehörlose Menschen verwenden solche Gebärdennamen.
+
 Schau dir echte Gebärden an und wähle einen Ausdruck, der zu deiner Figur passt. Zum Beispiel „schwarz“, weil dein Fell diese Farbe hat. Oder „schnell“, weil du eben besonders schnell läufst. Hier findest du gute Beispiele:
 
 | [DGS-Lexikon Spreadthesign](https://spreadthesign.com)                         | [DGS-Lexikon Signdict](https://signdict.org)                         |
@@ -42,156 +43,136 @@ Trage im Bogen die Fellfarbe und Fellmusterung (Streifen, Flecken) ein.
 
 ## 3. Alter
 
-Du würfelst dein Alter aus: ** 1W6 + 6** Damit bist du am Anfang zwischen 7 und 12 Jahre alt. So alt sind die meisten jungen Kadetten.
+Du würfelst dein Alter aus: **1W6 + 6**. Damit bist du am Anfang zwischen 7 und 12 Jahre alt. So alt sind die meisten jungen Kadetten.
 
 ## 4. Lebenspunkte
 
-Deine Lebenspunkte würfelst du einmal aus: ** 2W6 + 5**
+Deine Lebenspunkte würfelst du einmal aus: **2W6 + 5**
 
 Das ergibt einen Wert zwischen 7 und 17.
 
 * Wenn du dich **verletzt, dann verlierst** du Lebenspunkte.
 * Du **erholst dich über Nacht** allmählich. Pro geschlafener Nacht bekommst du **½W6 (aufgerundet) Lebenspunkte zurück**.
 
-## 5. Grundwerte
+## 5. Grundeigenschaften
 
 **Dein Charakter hat sechs Eigenschaften:**
 
-| Abkürzung | Bedeutung         | Erklärung                                        |
-|-----------|-------------------|--------------------------------------------------|
-| KL        | Klugheit          | 	um Rätsel zu lösen oder etwas zu verstehen      |
-| IN        | Intuition         | um etwas zu erahnen oder jemandem einzuschätzen  |
-| KK        | Körperkraft       | 	um etwas zu bewegen oder zu kämpfen             |
-| CH        | Charisma	         | um andere zu beeinflussen, sodass sie dich mögen |
-| GE        | Geschicklichkeit	 | um auszuweichen oder ein Schloss zu knacken      |
-| MU        | Mut	             | um zu sehen, ob du dich etwas traust             |
+| Abkürzung | Bedeutung        | Erklärung                                        |
+|-----------|------------------|--------------------------------------------------|
+| KL        | Klugheit         | Um Rätsel zu lösen oder etwas zu verstehen       |
+| IN        | Intuition        | Um etwas zu erahnen oder jemanden einzuschätzen  |
+| KK        | Körperkraft      | Um etwas zu bewegen oder zu kämpfen              |
+| CH        | Charisma         | Um andere zu beeinflussen, sodass sie dich mögen |
+| GE        | Geschicklichkeit | Um auszuweichen oder ein Schloss zu knacken      |
+| MU        | Mut              | Um zu sehen, ob du dich etwas traust             |
 
-Du hast **15 Punkte**, die du frei auf diese sechs Werte verteilen kannst. Ein Wert darf am Anfang nie höher als 5 sein und nie niedriger als 1.
+Du hast **15 Punkte**, die du frei auf diese sechs Werte verteilen kannst. Jeder Wert darf dabei nur 1, 2, 3, 4 oder 5 betragen. (Die Werte 0 und 6 sind also nicht möglich.)
 
 **Beispiel:** Rila verteilt ihre Punkte so: MU 3, KL 5, IN 2, CH 2, KK 1, GE 2. Sie ist also sehr klug und nicht besonders stark.
 
 ## 6. Fähigkeiten (Proben-Erleichterung)
 
-Dein Charakter hat – wie wir auch – bestimmte Fähigkeiten, aber auch Dinge, die ihm das Leben schwer machen.
-Du kannst zwischen drei und max. fünf Fähigkeiten für deinen Charakter selbst wählen. Du könntest zum Beispiel Fahrzeugsteuerung, Sicheres Auftreten und Staubschatten haben. Du kennst dich also mit Maschinen aus, andere mögen dich auf den ersten Blick, und du kannst dich gut verstecken.
+Dein Charakter hat – wie wir auch – bestimmte Fähigkeiten.
 
-**⚙️ Technik & Maschinen**
+Du kannst **drei Fähigkeiten** für deinen Charakter selbst wählen. Du könntest zum Beispiel **Fahrzeugsteuerung (3)**, **Sicheres Auftreten (2)** und **Staubschatten (1)** haben. Du kennst dich also mit Maschinen aus, andere mögen dich auf den ersten Blick, und du kannst dich gut verstecken.
 
-* Fahrzeugsteuerung  3
-* Maschinenwartung  2
-* Improvisationstechnik  1
-* Sensoren & Scanner nutzen  2
+| Kategorie                   | Fähigkeit                     | Wert |
+|-----------------------------|-------------------------------|------|
+| ⚙️ Technik & Maschinen      | Fahrzeugsteuerung             | 3    |
+|                             | Maschinenwartung              | 2    |
+|                             | Improvisationstechnik         | 1    |
+| 🔥 Überleben & Umwelt       | Navigation im Ödland          | 3    |
+|                             | Hitzeresistenz                | 2    |
+|                             | Vorratsschätzung              | 1    |
+| 🧠 Wissen & Analyse         | Planetoformungs-Wissen        | 2    |
+|                             | Mars-Geologie                 | 2    |
+|                             | Codes und Systeme             | 1    |
+| 🗣️ Team & Kommunikation     | Taktisches Denken             | 3    |
+|                             | Sicheres Auftreten            | 2    |
+|                             | Signalgeber                   | 2    |
+| 🤺 Kampf & Bewegung         | Nahkampf                      | 3    |
+|                             | Waffenkenntnis                | 2    |
+|                             | Guter Kletterer               | 2    |
+|                             | Schnelle Reaktion             | 1    |
+| 🛠️ Spezialfähigkeiten       | Nachtblick                    | 3    |
+|                             | Maschinensprache              | 2    |
+|                             | Staubschatten, lautlos bewegen | 1   |
+| 🎨 Musische Künste          | Dichten                       | 2    |
+|                             | Rhythmus & Helm-Kunst         | 1    |
+|                             | Lieder erfinden & singen      | 2    |
 
-**🔥 Überleben & Umwelt**
+**Weitere Fähigkeiten** (nicht im Schnellstarter enthalten):
 
-* Navigation im Ödland  3
-* Hitzeresistenz  2
-* Vorratsschätzung  1
-* Staubsturm-Taktik  1
+| Kategorie                   | Fähigkeit                     | Wert |
+|-----------------------------|-------------------------------|------|
+| ⚙️ Technik & Maschinen      | Sensoren & Scanner nutzen     | 2    |
+| 🔥 Überleben & Umwelt       | Staubsturm-Taktik             | 1    |
+| 🧠 Wissen & Analyse         | Feindliche Taktiken           | 2    |
+| 🗣️ Team & Kommunikation     | Kaltblütig unter Druck        | 2    |
+|                             | Mentale Stärke                | 1    |
+| 🛠️ Spezialfähigkeiten       | Feuerhand                     | 1    |
+| 🎨 Musische Künste          | Malen                         | 1    |
 
-**🧠 Wissen & Analyse**
+## 7. Einschränkungen (Proben-Erschwernis)
 
-* Planetoforming-Wissen  2
-* Mars-Geologie  2
-* Feindliche Taktiken  2
-* Codes und Systeme  1
+Du hast auch Einschränkungen. Jeder Charakter muss zu Beginn **mindestens drei** davon auswählen. Du könntest beispielsweise auf einem Auge blind, sozial unbeholfen oder paranoid sein. Die **Summe der Einschränkungswerte** muss mindestens so hoch sein wie die deiner gewählten Fähigkeiten. Achte darauf, dass sich Fähigkeiten und Einschränkungen nicht gegenseitig ausschliessen. (Es ergibt keinen Sinn, „Nachtblick“ mit „Schwache Nachtsicht“ zu kombinieren.)
 
-**🗣️ Team & Kommunikation**
+**Beispiel**: Dein Charakter hat Fahrzeugsteuerung (3), Sicheres Auftreten (2) und Staubschatten (1) => also insgesamt drei Fähigkeiten mit einer Wertigkeit von 3 + 2 + 1 = **6**. Also wählst du **Schwache Nachtsicht (1), Beatmungsgerät (3) und Paranoia (2)**; damit ergibt sich 1 + 3 + 2 = **6**.
 
-* Taktisches Denken  3
-* Kaltblütig unter Druck  2
-* Signalgeber  2
-* Mentale Stärke  1
+**⚠️ Einfache Einschränkung (1 Punkt)**
 
-**🤺 Kampf & Bewegung**
+| Bezeichnung           | Erklärung                                                                                  |
+|-----------------------|--------------------------------------------------------------------------------------------|
+| Schwache Nachtsicht   | Sieht in Dunkelheit deutlich schlechter als andere                                         |
+| Zittrige Hände        | Schlechte Feinmotorik, kann keine „fummeligen“ Arbeiten ausführen                          |
+| Sozial unbeholfen     | Scheu im Umgang mit anderen, verhält sich in ungewohnten oder stressigen Situationen gelegentlich unpassend |
+| Leichter Sprachfehler | Stottert oder spricht langsam                                                              |
+| Orientierungslos      | Verläuft sich schnell und verwechselt Richtungen (links / rechts, Abzweigungen, „wo kamen wir her?“) |
 
-* Nahkampf  3
-* Waffenkenntnis  2
-* Lautlos bewegen  2
-* Schnelle Reaktion  1
+**⚠️ Mittlere Einschränkung (2 Punkte)**
 
-**🛠️ Spezialfähigkeiten**
+| Bezeichnung       | Erklärung                                        |
+|-------------------|--------------------------------------------------|
+| Schwache Lunge    | Bei körperlicher Belastung schnell ausser Atem    |
+| Paranoia          | Misstraut Teammitgliedern, sieht überall Verrat  |
+| Einäugig          | Eingeschränktes Sichtfeld und räumliches Sehen   |
+| Ungeübter Kämpfer | Verliert in fast jedem Nahkampf                  |
 
-* Nachtblick  3
-* Maschinensprache  2
-* Feuerhand  1
-* Staubschatten  1
+**⚠️ Grössere Einschränkung (3 Punkte)**
 
-**🎨 Musische Künste**
+| Bezeichnung           | Erklärung                                                                                              |
+|-----------------------|--------------------------------------------------------------------------------------------------------|
+| Entwicklungsverzögert | Versteht vieles langsamer, braucht Hilfe                                                               |
+| Nicht sprechfähig     | Kommuniziert über Gesten / Tafeln                                                                      |
+| Lähmung ab Hüfte      | Braucht Hilfsmittel, verletzungsgefährdet                                                              |
+| Beatmungsgerät        | Auf ein Beatmungsgerät angewiesen                                                                      |
+| Schwere PTBS (PTSD)   | Posttraumatische Belastungsstörung (Post-traumatic Stress Disorder) mit Panik oder Erstarren bei Reizauslösern |
 
-* Dichten  2
-* Rhythmus und Helm-Kunst  1
-* Lieder erfinden und singen  2
-* Malen  1
+**Weitere Einschränkungen** (nicht im Schnellstarter enthalten):
 
-## 7. Einschränkungen
-
-Suche dir mindestens 3 Einschränkungen in derselben Wertigkeit aus, wie Du gute Eigenschaften hast.
-
-**Beispiel**: Dein Charakter hat Fahrzeugsteuerung (3), Signalgeber (2) und Lautlos bewegen (2) => also insgesamt gute
-Eigenschaften mit einer Wertigkeit von 3+2+2 = 7
-
-Also wählst du Schwache Nachtsicht (1), Blind auf einem Auge und Lichtempfindlichkeit (3) und Künstliches Bein (3), also 1+3+3 = 7
-
-Statt zu wählen kannst du auch einfach mit 2 W6 würfeln. Ggf. musst du ein bisschen anpassen, weil ich manche guten Eigenschaften und Einschränkungen einander ausschliessn, z. B.Lautlos bewegen und Lärmverursacher.
-
-**⚠️ Kleine Einschr. (1 Pkt)**
-
-(Leicht störend, situationsabhängig)
-
-| Bezeichnung             | Erklärung                                                                 |
-|------------------------|--------------------------------------------------------------------------|
-| Schwache Nachtsicht    | Sieht in Dunkelheit deutlich schlechter als andere                      |
-| Chronischer Husten     | Besonders bei Staub / Anstrengung                                       |
-| Lichtempfindlich       | Grelle Helligkeit verursacht Schmerzen                                 |
-| Leichter Sprachfehler  | Stottert oder spricht langsam                                          |
-| Ungeschickte Hände     | Probleme mit Feinmotorik oder Technik                                  |
-| Ungeduldig             | Verliert schnell die Nerven bei Wartezeiten oder Routine               |
-| Lärmverursacher        | Bewegt sich laut, klappert oder tritt auffällig                        |
-| Kleiner als andere     | Wird oft übersehen oder unterschätzt                                   |
-| Sozial unbeholfen      | Wirkt merkwürdig, redet sich schnell in Schwierigkeiten                |
-| Stauballergie          | Husten, Niesen, gereizte Augen                                         |
-| Schwache Orientierung  | Verläuft sich leicht in unbekannten Umgebungen                         |
-
-**⚠️ Mittl. Einschr. (2 Pkt)**
-
-(Haben klar spürbare Auswirkungen, aber noch mit Mühe ausgleichbar)
-
-| Bezeichnung            | Erklärung                                                                 |
-|------------------------|--------------------------------------------------------------------------|
-| Schwache Lunge         | Bei Belastung schnell ausser Atem                                        |
-| Paranoia               | Misstraut Teammitgliedern, sieht überall Verrat                         |
-| Einäugig               | Eingeschränktes Sichtfeld und räumliches Sehen                          |
-| Ungeübter Kämpfer      | Verliert in Nahkämpfen                                                  |
-| Technikfeindlich       | Schwierigkeiten im Umgang mit Maschinen                                 |
-| Traumatisiert          | Wird bei bestimmten Reizen handlungsunfähig                             |
-| Schwerfällig           | Langsame Bewegungen, schlecht im Ausweichen                             |
-| Anfallsleiden          | Gefahr von Anfällen unter Stress oder Reizen                            |
-| Koordinationsstörung   | Ungeschickte oder verzögerte Bewegungen                                 |
-| Schwache Muskeln       | Kann wenig tragen oder lange laufen                                     |
-| Tremor (Zittern)       | Zittern erschwert präzise Arbeiten                                      |
-| Angst vor Dunkelheit   | Panik oder starke Angst in dunklen Umgebungen                           |
-| Entwicklungsverzögert  | Versteht vieles langsamer, braucht Hilfe                                |
-
-**⚠️️ Grosse Einschr. (3 Pkt)**
-
-(Massiv einschränkend, dominanter Teil der Figur)
-
-| Bezeichnung                       | Erklärung                                         |
-|-----------------------------------|---------------------------------------------------|
-| Nicht sprechfähig                 | Kommuniziert über Gesten oder Hilfsmittel         |
-| Lähmung ab Hüfte                  | Braucht Hilfsmittel, verletzungsgefährdet         |
-| Beatmungsgerät                    | Auf regelmässige Maschinen angewiesen              |
-| Massive PTSD / PTBS               | Panik oder Erstarren bei bestimmten Reizen        |
-| Künstliches Bein                  | Eingeschränkte Beweglichkeit                      |
-| Chronische Schmerzen              | Belastung nur eingeschränkt möglich               |
-| Klaustrophobie                    | Panik in engen Räumen                             |
-| Wutanfälle                        | Verliert in Stresssituationen die Kontrolle       |
-| Maschinenhass                     | Verweigert Zusammenarbeit mit Technik/KI          |
-| Psychische Instabilität           | Wahnvorstellungen oder Realitätsverlust           |
-| Starke Entwicklungsverzögerung    | Stark eingeschränktes Verständnis                 |
-| Blind auf einem Auge + lichtempf. | Kombination aus Sehfeldverlust und Lichtproblemen |
-| Orientierungslos                  | Schlechte Orientierung auch in bekanntem Gelände  |
+| Bezeichnung                       | Erklärung                                         | Punkte |
+|-----------------------------------|---------------------------------------------------|--------|
+| Chronischer Husten                | Besonders bei Staub / Anstrengung                 | 1      |
+| Lichtempfindlich                  | Grelle Helligkeit verursacht Schmerzen            | 1      |
+| Ungeduldig                        | Verliert schnell die Nerven bei Wartezeiten oder Routine | 1 |
+| Lärmverursacher                   | Bewegt sich laut, klappert oder tritt auffällig   | 1      |
+| Kleiner als andere                | Wird oft übersehen oder unterschätzt              | 1      |
+| Stauballergie                     | Husten, Niesen, gereizte Augen                    | 1      |
+| Technikfeindlich                  | Schwierigkeiten im Umgang mit Maschinen           | 2      |
+| Traumatisiert                     | Wird bei bestimmten Reizen handlungsunfähig       | 2      |
+| Schwerfällig                      | Langsame Bewegungen, schlecht im Ausweichen       | 2      |
+| Anfallsleiden                     | Gefahr von Anfällen unter Stress oder Reizen      | 2      |
+| Koordinationsstörung              | Ungeschickte oder verzögerte Bewegungen           | 2      |
+| Schwache Muskeln                  | Kann wenig tragen oder lange laufen               | 2      |
+| Angst vor Dunkelheit              | Panik oder starke Angst in dunklen Umgebungen     | 2      |
+| Künstliches Bein                  | Eingeschränkte Beweglichkeit                      | 3      |
+| Chronische Schmerzen              | Belastung nur eingeschränkt möglich               | 3      |
+| Klaustrophobie                    | Panik in engen Räumen                             | 3      |
+| Wutanfälle                        | Verliert in Stresssituationen die Kontrolle       | 3      |
+| Maschinenhass                     | Verweigert Zusammenarbeit mit Technik/KI          | 3      |
+| Psychische Instabilität           | Wahnvorstellungen oder Realitätsverlust           | 3      |
+| Blind auf einem Auge + lichtempf. | Kombination aus Sehfeldverlust und Lichtproblemen | 3      |
 
 ## 8. Geheimnisse & Questen
 
@@ -207,15 +188,15 @@ Hier eine Auswahl an möglichen Questen / Spleens
 1. Kleptomanie – Steckt ständig kleine Dinge ein. Gibt sie später manchmal wieder zurück.
 2. Angst vor Brumsen – Brumsen are harmless, but the character panics when one comes close.
 3. Essensdieb – Kann an fremdem Essen einfach nicht vorbeigehen. „Ich wollte nur mal probieren.“
-4. Plötzenfreund – Muss jede Plötze begrüßen und füttern, sobald eine auftaucht.
+4. Plötzenfreund – Muss jede Plötze begrüssen und füttern, sobald eine auftaucht.
 5. Sammelwut – Sammelt Schrauben, Steine, Knöpfe oder andere völlig nutzlose Dinge.
-6. Türkontrollierer – Muss jede Tür mindestens zweimal öffnen und schließen.
+6. Türkontrollierer – Muss jede Tür mindestens zweimal öffnen und schliessen.
 7. Zeitangst – Hat Angst, dass plötzlich eine Zeitmaschine auftaucht.
 8. HR-Flüsterer – Spricht mit Hebrobotern, als wären sie lebendige Tiere.
 9. Dosenöffner – Kann an keiner Konservendose vorbeigehen, ohne nachzusehen, was darin ist.
 10. Verlaufensgenie – Verläuft sich zuverlässig, selbst an Orten, die er gut kennt.
 11. Fluchender Techniker – Beschimpft jedes Gerät, das nicht sofort funktioniert.
-12. Tempelzwang – Muss an jedem Tempel kurz hineinschauen. „Man weiß ja nie.“
+12. Tempelzwang – Muss an jedem Tempel kurz hineinschauen. „Man weiss ja nie.“
 13. Schlafsammler – Schläft bei jeder Gelegenheit ein. Auch an völlig ungeeigneten Orten.
 14. Bröselangst – Kann es nicht ertragen, wenn Essen Krümel hinterlässt.
 15. Geheimniskrämer – Flüstert grundsätzlich, selbst wenn niemand zuhört.
@@ -227,6 +208,39 @@ Hier eine Auswahl an möglichen Questen / Spleens
 
 Der Spieler / Charakter gewinnt eine Eigenmotivation und probiert speziell Dinge aus, um seine Queste zu erfüllen.
 Es erleichtert Dich als Meister - andererseits fordert es Dich auch, weil die Charaktere komische Dinge tun.
+
+## 9. Gladiatorenkarten
+
+Der **Kessel** ist ein beliebter Gladiatorensport der Marser, bei dem speziell umgebaute HRs (Hebrobotos) gegeneinander antreten. Die Kämpfe sind keine Todesduelle, sondern ein geregelter Punktesport mit jeder Menge Show, spektakulären Maschinen und berühmten Gladiatoren (siehe [HR-Gladiatoren](../kultur/hrg-karten.md)).
+
+Besonders bei jungen Marsern sind die dazugehörigen **Gladiatorenkarten** begehrte Sammel- und Tauschobjekte. Jede Karte zeigt einen bekannten Gladiator, seinen HR, dessen Bewaffnung, besondere Fähigkeiten und die bisherigen Kampferfolge.
+
+Zu Beginn erhält jeder Charakter **zwei Gladiatorenkarten** aus den folgenden 20 Karten. Welche das sind, wird für jede Karte einzeln mit **1W20** ausgewürfelt. Das Würfelergebnis entspricht der jeweiligen Kartennummer. Wird dieselbe Kartennummer zweimal gewürfelt, besitzt der Charakter diese Gladiatorenkarte doppelt.
+
+Die beiden gezogenen Karten gehören ab sofort zur persönlichen Sammlung des Charakters und können im Laufe des Abenteuers mit anderen Marsern getauscht werden. Trage sie im Charakterbogen ein.
+
+| Nr. | Gladiator                | Kurzbeschreibung                                                  |
+|-----|--------------------------|-------------------------------------------------------------------|
+| 1   | Brakk, der Rote          | Aggressiver Kämpfer mit massiven, hitzegeschützten Schlagarmen.   |
+| 2   | Mörder Murk              | Faustkämpfer mit gewaltigen mechanischen Fäusten.                 |
+| 3   | Kryll, der Stählerne     | Schwer gepanzerter, nahezu unaufhaltsamer Koloss.                 |
+| 4   | Jaxx, die Staubklaue     | Flinke Kämpferin mit besonders langen Greifarmen.                 |
+| 5   | Torn, der Brecher        | Kraftvoller Ringer, der Gegner packt und zu Boden bringt.         |
+| 6   | Zylle, die Flinke        | Blitzschnelle Gladiatorin mit schnellen Schlagfolgen.             |
+| 7   | Grend, der Zertrampler   | Schwergewicht mit gewaltigen Stampfbeinen und Schockplatten.      |
+| 8   | Sark, der Stille         | Ruhiger Präzisionskämpfer mit gezielten Angriffen.                |
+| 9   | Drav, der Eisenwolf      | Wilder Klauenkämpfer mit schnellen Sprungangriffen.               |
+| 10  | Flekk, der Narbige       | Erfahrener Veteran mit einem vielfach reparierten HR.             |
+| 11  | Nixx, die Gifthand       | Ihre Mod-Gel-Waffen beeinträchtigen gegnerische HRs.              |
+| 12  | Thren, der Lufthammer    | Kraftprotz mit schweren Hammerarmen für Abwärtsschläge.           |
+| 13  | Rend, der Knochensammler | Klingenkämpfer, der besiegten HRs technische Trophäen abnimmt.    |
+| 14  | Skorr, der Hakenmann     | Zieht Gegner mit Magnet-Enterhaken heran.                         |
+| 15  | Vohr, die Kaltherzige    | Präzisionskämpferin, die technische Schwachstellen ausnutzt.      |
+| 16  | Metz, der Schädelspalter | Nahkämpfer mit Beilklingen und experimenteller Neuralsteuerung.   |
+| 17  | Lugg, der Wüterich       | Massiver Rammspezialist mit schwerer Frontpanzerung.              |
+| 18  | Harn, der Staubfürst     | Eleganter Gladiator mit aussergewöhnlicher Präzision.             |
+| 19  | Krüx, das Phantom        | Wird mithilfe eines Nachtigallerators kurzzeitig unsichtbar.      |
+| 20  | Vant, der Funkenschläger | Elektro-Kämpfer, dessen Treffer gegnerische Technik stören.       |
 
 ## Stufenanstieg
 

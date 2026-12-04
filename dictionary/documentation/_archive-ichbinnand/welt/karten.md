@@ -23,7 +23,7 @@
 – Dunkel, lebensfeindlich, stark bromverseucht
 – Heimat von Raummolchen und Flittermolchen
 
-**4.Wehrerziehungslager (WEL)**
+**4.Wehrertüchtigungslager (WEL)**
 – Ausbildungsstätte der MZ-Kadetten
 – Befindet sich auf Gelände eines alten Raumhafens
 – Ausstattung:
@@ -40,11 +40,11 @@
 – Ort zur Aufbahrung Verstorbener
 – Beispiel: Tante Mary nach Angriff auf Bromsal
 
-## Wehrerziehungslager und Umgebung
+## Wehrertüchtigungslager und Umgebung
 
 {%include-markdown "./karten/wehr-erziehungs-lager-und-umgebung.md" %}
 
-🛡️ Wehrerziehungslager (WEL)
+🛡️ Wehrertüchtigungslager (WEL)
 
 – Gelegen auf altem Raumhafen-Areal
 – Ausbildungsort der MZ-Kadetten
@@ -67,7 +67,7 @@ Umliegende Bauernhöfe:
 
 - z. B. Hof von Brul Eryn oder Krop Orbs Eltern
 
-## Wehrerziehungslager und Alter Raumhafen
+## Wehrertüchtigungslager und Alter Raumhafen
 
 {%include-markdown "./karten/wehrerziehungslager-und-alter-raumhafen.md" %}
 

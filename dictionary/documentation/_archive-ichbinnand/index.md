@@ -10,7 +10,7 @@ Hab Spass auf dem Mars! Erlebe Gefahrem und Abenteuer! Und wie weit wirst du geh
 
 1. Du bist eine Katze auf zwei Beinen.
 2. Du lebst auf dem Mars. Die Atmosphäre des Mars ist giftig und darum brauchst du einen Schutzanzug.
-3. Der Marsianische Zephir herrscht über den Mars. Er ist wahnsinning und hat einen Krieg angezettelt.
+3. Der Marsianische Zephyr herrscht über den Mars. Er ist wahnsinning und hat einen Krieg angezettelt.
 4. Du bist zwangsweise Mitglied in der Kadettschaft. Dort sollst du zu einem ordentlichen, wehrfähigen Soldaten erzogen werden.
 5. Irgendwann merkst du, dass das alles irgendwie gar kein Spiel ist. Was wirst du tun?
 
@@ -51,10 +51,10 @@ Ja, Kacke ... Krieg und Kindsein ...
     Okay, ihr seid erst 8 Winter alt, manche sogar 16.
     Aber man muss früh anfangen – schließlich wollen wir den Krieg gewinnen.
 
-    Daher: **Viel Spaß im Wehrerziehungslager**
+    Daher: **Viel Spaß im Wehrertüchtigungslager**
     und danach bei eurem ersten richtigen Auftrag:
     der **Observation der Mars-Kristallnacht**.
-    Ihr werdet den Marsianischen Zephir stolz machen!
+    Ihr werdet den Marsianischen Zephyr stolz machen!
 Kleiner Tipp: Und schau zu, dass niemand mitbekommt, dass deine Schwester behindert ist. Sonst kommen sie sie holen ... also verrate keinem dein Geheimnis.
 
 

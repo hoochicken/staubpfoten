@@ -30,7 +30,7 @@ Unbeabsichtigt gerufen durch den Neith-Unfall landet eine barbische Vorhut mit e
 
 Eine Unterströmung der Barben landete auf dem Mars. Am Bord eine grosse Menge oranijentemplischer Gläubiger. Diese waren vollkommen entsetzt über die Zustande auf dem Mars.
 
-Nur "richtiges" Leben ist erlaubt. KI ist Häresie und daher verboten. Die Glaubensrichtung greift schnell um sich und die orangekatholische Gruppierung stellt eine Truppe auf die Beine, welche KI mit Hass und Nachdruck verfolgt. Dies gipfelt in der Machtergreifung des sogenannten Marsianischen Zephirs und dem Zweiten Interplanetarischen Krieg.
+Nur "richtiges" Leben ist erlaubt. KI ist Häresie und daher verboten. Die Glaubensrichtung greift schnell um sich und die orangekatholische Gruppierung stellt eine Truppe auf die Beine, welche KI mit Hass und Nachdruck verfolgt. Dies gipfelt in der Machtergreifung des sogenannten Marsianischen Zephyrs und dem Zweiten Interplanetarischen Krieg.
 
 
 
@@ -50,9 +50,9 @@ Die Planeten werden verteilt und ein Nichtangriffspakt geschlossen. DIe Barben b
 
 
 
-## 2033 Machtergreifung Marsianischer Zephir
+## 2033 Machtergreifung Marsianischer Zephyr
 
-Ein Politiker, der als Marsianischer Zephir bezeichnet wird, kommt an die Macht. Er verspricht den Marsern ein besseres Leben unter marsianischer Herrschaft. Denn der Marsiaischen Verherrschaft würden die Ressourcen im Sonnensystem zustehen. Bereits jugendliche Marser werden in Jugendgruppen indoktriniert bei den sogenannten MZ-Kadetten.
+Ein Politiker, der als Marsianischer Zephyr bezeichnet wird, kommt an die Macht. Er verspricht den Marsern ein besseres Leben unter marsianischer Herrschaft. Denn der Marsiaischen Verherrschaft würden die Ressourcen im Sonnensystem zustehen. Bereits jugendliche Marser werden in Jugendgruppen indoktriniert bei den sogenannten MZ-Kadetten.
 
 Alle KI werden in Lagern verpflichtet. Die Fabrik wird stillgelegt. Nach und nach werden die überflüssigen KI entpersonalisiert oder komplett zerstört.
 
@@ -60,7 +60,7 @@ Alle KI werden in Lagern verpflichtet. Die Fabrik wird stillgelegt. Nach und nac
 
 ## 2034 Beginn Zweiter Interplanetarische Krieg
 
-Der Marsianische Zephir fingiert einen terranen? Angriff auf den Mars. Im weiteren Verlauf werden immer mehr Planeten mit in den Konflikt hineingezogen, bis das ganze Sonnenystem daran beteiligt ist - und sogar dieBarben von Proxima Zentauri.
+Der Marsianische Zephyr fingiert einen terranen? Angriff auf den Mars. Im weiteren Verlauf werden immer mehr Planeten mit in den Konflikt hineingezogen, bis das ganze Sonnenystem daran beteiligt ist - und sogar dieBarben von Proxima Zentauri.
 
 
 

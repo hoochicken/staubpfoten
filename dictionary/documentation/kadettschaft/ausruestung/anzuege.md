@@ -63,6 +63,3 @@ Für Tauchgänge in Wasserseen und Wasser-Flüssen.
 
 {%include-markdown "./anzuege/bord-anzug.md" %}
 
-## Arbeitsanzüge
-
-[in Arbeit]

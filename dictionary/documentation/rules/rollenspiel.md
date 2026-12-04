@@ -1,42 +1,37 @@
-# Rollenspiel - eine gemeinsame Geschichte
+# Rollenspiel – eine gemeinsame Geschichte
 
-Ein Rollenspiel ist wie eine gemeinsame Geschichte. Die erzählt ihr gemeinsam.
+Ein Rollenspiel ist wie eine Geschichte, die ihr gemeinsam erzählt und durch eure Entscheidungen selbst gestaltet.
 
-**Einer (der Meister)** kennt die **ganze Geschichte**. Er erzählt den anderen Spielern
+Eine Person ist die **Spielleitung** („Meister“): Sie kennt das Abenteuer, beschreibt die Welt und erzählt, was die Figuren erleben. Sie entscheidet auch, welche Folgen eure Handlungen haben.
 
-* wo sie sich befinden
-* wen oder welche Tiere sie treffen und
-* welche Auswirkungen ihre Handlungen haben
-
-Die anderen sind **die Spieler** und erzählen mit und sprechen und handeln.
+Und die **Spieler** spielen ihre Figuren: Ihr trefft Entscheidungen, sprecht in der Rolle und handelt – so entsteht die Geschichte.
 
 ![der-weg-ins-abenteuer.jpeg](_images%2Fder-weg-ins-abenteuer.jpeg)
 
-## Benötigte Materialien
+## Das braucht ihr zum Spielen
 
-Das braucht ihr zum Spielen
+* **Charakterbogen** – für jeden Spieler einen; die Kopiervorlagen findet ihr unter [Charaktererstellung](charaktererstellung.md).
+* **Stifte**, am besten Bleistifte, dazu Radierer und Spitzer.
+* **Zwei sechsseitige Würfel (W6)**. Hier steht 1W6 für einen sechsseitigen Würfel, 2W6 für zwei Würfel und ½W6 für einen „halben“ Würfel. Keine Sorge: Du musst den Würfel nicht zersägen. Stattdessen wird der erwürfelte Wert halbiert und anschliessend gemäss der jeweiligen Regel auf- oder abgerundet.
+* Für den Meister: zusätzlich einen **zwanzigseitigen Würfel (1W20)**.
+* Ein **Abenteuer** oder eine Geschichte – für den Meister.
 
-* Charakterbogen – für jeden Spieler einen
-* Stifte
-* zwei sechsseitige Würfel (W6). (Im Regelbuch steht 1W6 für einen sechsseitigen Würfel, 2W6 für zwei Würfel und ½W6 für einen „halben“ Würfel. Keine Sorge: Du musst den Würfel nicht zersägen. Stattdessen wird der erwürfelte Wert halbiert und anschliessend auf- oder abgerundet.)
-* ein Abenteuer / Geschichte – für den Meister
+## So spielt ihr! – als „Meister“
 
-## So spielt ihr ! - als „Meister“
+In diesem Spiel gibt es eine besondere Rolle: die Spielleitung (auch „Meister“ genannt).
 
-Es gibt bei diesem Spiel einen besonderen Teilnehmer: den „Meister“.
+Als Meister beschreibst du die Welt. Du kennst die Geschichte und führst als erzählende Person durch das Abenteuer. Du nimmst die Spieler an die Hand und führst sie durch die Geschichte. Du beschreibst jeden Raum, jede Umgebung und jede Person, die in der Geschichte vorkommt, sowie das Geschehen. Ausserdem spielst du alle **Nichtspielercharaktere** (NPCs, englisch: „Non-Player Characters“). Wir verwenden hier die Abkürzung NPCs, da sie in Rollenspielkreisen gebräuchlicher ist. Das sind alle Personen und Figuren, die in der Geschichte vorkommen und nicht von den Spielern gespielt werden.
 
-Als Meister beschreibst du die Welt. Du kennst die Geschichte und bist der **Haupterzähler**. Du nimmst die Spieler an die Hand und führst sie durch die Geschichte. Du beschreibst jeden Raum, jede Umgebung, jede Person, die in der Geschichte vorkommt.
+Du **hilfst** den Spielern, wenn sie nicht weiterwissen. Du ermöglichst ihnen ein **faires Spiel**, **Spannung** und vor allem **viel Spass**.
 
-Du **hilfst** den Spielern, wenn sie nicht weiterwissen. Du ermöglichst den Spielern ein **faires Spiel**, **Spannung** und vor allem **viel Spass**.
+Die Spielleitung kennt die **Würfelregeln** und trägt die **grösste Verantwortung**. Als Meister kannst du moralische Konflikte aufbauen, damit nicht nur der Charakter wächst, sondern auch die Person dahinter an den Herausforderungen reift.
 
-(Der Meister kennt in der Regel die **Würfel-Regeln** und trägt die **grösste Verantwortung**. Als Meister hast du die Möglichkeit, moralische Konflikte aufzubauen, sodass nicht nur der Charakter wächst. Auch der Spieler dahinter wird an diesen Herausforderungen massiv wachsen.)
+## So spielt ihr! – als „Spieler“
 
-## So spielt ihr ! - als „Spieler“
-
-Und du beschreibst, was dein Charakter macht. Dein Charakter? Wer bist du überhaupt?
+Als Spieler beschreibst du, was deine Figur tut und sagt. Deine Figur ist dein Charakter – aber wer bist du eigentlich?
 
 ![image](_images/charakter-ausmalbild.png)
 
-Du bist ein Marser – ein felines (ein katzenhaftes) Wesen. Du lebst in deiner Wohnbleibe. Und immer wenn du rausgehst, hast du einen Anzug an. Denn draussen ist es giftig: Überall ist Brom. Halte also deinen Anzug immer schön in Ordnung.
+In diesem Spiel bist du ein Marser: ein felines (katzenhaftes) Wesen. Du lebst in deiner Wohnbleibe. Wenn du nach draussen gehst, trägst du immer einen Schutzanzug – denn draussen ist es giftig: Überall liegt Brom in der Luft. Halte deinen Anzug deshalb gut in Schuss.
 
-Du siehst also so aus, wie das Bild hier zeigt. Drucke das Bild hier gerne aus und male das Bild gerne bunt an! Dafür ist es da ;-)
+Deine Figur sieht ungefähr so aus wie auf dem Bild. Du kannst es gern ausmalen – genau dafür ist es da ;-)

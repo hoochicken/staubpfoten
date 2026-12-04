@@ -104,7 +104,7 @@ Karlsstille wirkt ordentlich, ruhig und beinahe ein wenig zu aufgeräumt. Zwisch
 
 **Verfügbare Verkehrsmittel**
 
-- Raumhafen (Raumschiff) nach Karlsstille, Heilbromm, Stuttegatte, Dammstadt, Farnfurt, Fulbrom, Nürnbrom, Erdfurt, Tresten, Lapzi, Hall, Pottisdammis
+- Lufthafen (Raumschiff) nach Karlsstille, Heilbromm, Stuttegatte, Dammstadt, Farnfurt, Fulbrom, Nürnbrom, Erdfurt, Tresten, Lapzi, Hall, Pottisdammis
 - Lufthafen (Ornithopter) nach Karlsstille, Heilbromm, Stuttegatte, Dammstadt, Farnfurt, Fulbrom, Nürnbrom, Erdfurt, Tresten, Lapzi, Hall, Pottisdammis
 - LT / Lasttransport (LT) nach Karlsstille, Heilbromm, Stuttegatte, Dammstadt, Farnfurt, Fulbrom, Nürnbrom, Erdfurt, Tresten, Lapzi, Hall, Pottisdammis
 - Gruppenstrampler

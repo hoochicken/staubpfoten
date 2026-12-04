@@ -65,14 +65,14 @@ Vogel. Zwei Hebrobotos stehen am Port:
 
 Der Stabscontainer ist olivgrün, mit einer grellgelben Tür und Funkantenne. Daneben: das Schrottfeld. Alte
 Raumschiffteile liegen unter der roten Marskruste wie Knochen. Vieles glitzert silbern oder ist mit lila Rost
-überzogen – Relikte vom alten Raumhafen.
+überzogen – Relikte vom alten Lufthafen.
 
 **4. Wachhäuschen**
 
 Ein kleiner, würfelförmiger Posten aus sandfarbenem Komposit. Innen blinkt ein grünes Display. Aussen hängt eine
 zerschlissene Flagge. Ein übergrosser Helm liegt auf der Fensterbank – wohl vergessen.
 
-**5. Landeplatz des alten Raumhafens**
+**5. Landeplatz des alten Lufthafens**
 
 Graubraune Betonplatten mit ausgebleichten Futhark-Zeichen, die unter dem Staub hervorblitzen. Zwischen den Rissen
 summen die Brumsenstöcke – dunkelviolett-glänzende Bienenröhren mit wächsernen Ringen, aus denen warmer Duft aufsteigt.
@@ -82,7 +82,7 @@ summen die Brumsenstöcke – dunkelviolett-glänzende Bienenröhren mit wächse
 Reinweisser Blockbau mit spiegelnden Fenstern und blauen Leuchtstreifen. Zwei echte Soldaten stehen davor – grün-grau
 uniformiert, mit goldenen Rangabzeichen. Das Gebäude strahlt Ordnung, aber auch Angst aus.
 
-**7. Lagerhalle des alten Raumhafens**
+**7. Lagerhalle des alten Lufthafens**
 
 Breite Halle mit rostigen Wänden, die im Sonnenlicht orange schimmern. Drinnen stehen nur noch drei Container:
 

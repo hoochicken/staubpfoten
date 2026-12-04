@@ -34,7 +34,7 @@ Diese Datei ordnet die vorhandenen Figuren nach Rolle und Einsatzbereich. Doppel
 
 - **Aussehen:** Felin mit dunkelgrauem Fell; trägt immer ein Tuch über dem Mund.
 - **Spezialgebiet:** Baumaterialien, Ersatzteile und Medikamente.
-- **Schmuggelroute:** Vom Schrottfeld über versteckte Pfade durch den alten Raumhafen zu den **Dämmerhäusern** – Pflege- und Versteckorte für Versehrte, die offiziell keine Rationen mehr bekommen.
+- **Schmuggelroute:** Vom Schrottfeld über versteckte Pfade durch den alten Lufthafen zu den **Dämmerhäusern** – Pflege- und Versteckorte für Versehrte, die offiziell keine Rationen mehr bekommen.
 
 **Taro Vess**
 

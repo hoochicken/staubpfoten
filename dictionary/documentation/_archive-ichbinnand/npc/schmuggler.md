@@ -4,7 +4,7 @@
 
 * Felin, dunkelgraues Fell, trägt immer ein Tuch über den Mund.
 * Spezialisiert auf Baumaterialien, Ersatzteile und Medikamente.
-* Schmuggelroute: vom Schrottfeld über versteckte Pfade durch den alten Raumhafen, dann weiter in Richtung „Dämmerhäuser“ (Pflege- und Versteckorte für Versehrte, die offiziell keine Rationen mehr bekommen).
+* Schmuggelroute: vom Schrottfeld über versteckte Pfade durch den alten Lufthafen, dann weiter in Richtung „Dämmerhäuser“ (Pflege- und Versteckorte für Versehrte, die offiziell keine Rationen mehr bekommen).
 
 ## 🐾 Taro Vess
 

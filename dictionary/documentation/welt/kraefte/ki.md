@@ -140,7 +140,7 @@ wird besonders kreativ.
 
 * Typ: Schwerlast-Mechroboter
 * Funktion: Transport & Verladearbeiten
-* Beschreibung: Ein riesiger, hydraulischer Zweiarm-Mech mit verbeulter Panzerung, oft am alten Raumhafen im Einsatz.
+* Beschreibung: Ein riesiger, hydraulischer Zweiarm-Mech mit verbeulter Panzerung, oft am alten Lufthafen im Einsatz.
   Kann Container heben wie Spielzeug.
 * 🛠️ Spricht langsam, wirkt schläfrig – ist aber zäh wie Stahl.
 

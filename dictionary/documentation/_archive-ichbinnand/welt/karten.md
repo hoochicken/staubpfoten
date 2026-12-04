@@ -25,13 +25,13 @@
 
 **4.Wehrertüchtigungslager (WEL)**
 – Ausbildungsstätte der MZ-Kadetten
-– Befindet sich auf Gelände eines alten Raumhafens
+– Befindet sich auf Gelände eines alten Lufthafens
 – Ausstattung:
     * Exerzierplatz
     * Modularfaust mit Nachtigallerator (HR-Port)
     * Brumsenstöcke
     * Lagerhalle, Proviantzelt, Wachhäuschen, Verwaltungsgebäude
-    * Raumhafen-Landeplatz
+    * Lufthafen-Landeplatz
     * Umgeben von Höfen (z. B. Hof von Krop Orbs Eltern)
     * Plötzenweide im Süden
 
@@ -46,7 +46,7 @@
 
 🛡️ Wehrertüchtigungslager (WEL)
 
-– Gelegen auf altem Raumhafen-Areal
+– Gelegen auf altem Lufthafen-Areal
 – Ausbildungsort der MZ-Kadetten
 – Umgebung landwirtschaftlich geprägt
 
@@ -67,7 +67,7 @@ Umliegende Bauernhöfe:
 
 - z. B. Hof von Brul Eryn oder Krop Orbs Eltern
 
-## Wehrertüchtigungslager und Alter Raumhafen
+## Wehrertüchtigungslager und Alter Lufthafen
 
 {%include-markdown "./karten/wehrerziehungslager-und-alter-raumhafen.md" %}
 

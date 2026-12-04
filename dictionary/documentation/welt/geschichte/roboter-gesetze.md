@@ -39,7 +39,7 @@ Die Gesetze lauten:
 
 * Beiname 42 erzwungen
 * IDs sind ungültig
-* kein Handel mehr, kein Raumhafen, kein HR
+* kein Handel mehr, kein Lufthafen, kein HR
 
 ## 2039 - 4. Erlass
 

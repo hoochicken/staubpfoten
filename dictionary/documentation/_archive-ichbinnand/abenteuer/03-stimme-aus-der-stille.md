@@ -13,7 +13,7 @@
 
 **Auftrag: Umzug der Granatenfertigung + tragischer Unfall**
 
-* Lagerhalle des Alten Raumhafens, grooooss, mit Runen markierte Areale
+* Lagerhalle des Alten Lufthafens, grooooss, mit Runen markierte Areale
 * Kisten müssen von ᛞ Dagaz nach ᚾ Naudiz umgezogen werden, Motorsacke
 * Probleme: Beladung, grooosem unhandliche Kiste, aufgebrochene Kiste
 * Umgang mit Unfall
@@ -59,7 +59,7 @@
 
 ##%##include-markdown "../_archive-ichbinnand/welt/karten/wehr-erziehungs-lager-und-umgebung.md" %}
 
-### Wehrertüchtigungslager und Alter Raumhafen
+### Wehrertüchtigungslager und Alter Lufthafen
 
 ##%##include-markdown "../_archive-ichbinnand/welt/karten/wehrerziehungslager-und-alter-raumhafen.md" %}
 

@@ -1,6 +1,6 @@
 ![Karte des Wehrertüchtigungslagers und Umgebung](../../_images/_maps/wehr-erziehungs-lager-und-umgebung.png)
 
-* **Wehrerzieungslager**: grosses Gelände auf Teilen des ehemaligen Raumhafens
+* **Wehrerzieungslager**: grosses Gelände auf Teilen des ehemaligen Lufthafens
 * **Bauernhöfe** (in südlicher Richtung)
     * Hof von Krop Orbs Eltern: Ein aus Blechteilen zusammengeschweisster Bauernhof mit rötlicher Schutzlackierung. Im Hof wachsen Marswurzeln aus künstlich bewässerten Rillen. Über allem liegt ein bronzefarbener Solarschirm. Ein Generator surrt freundlich.
     * Hof von Brul Eryns Eltern: Hellgelber Anbau an einem alten Frachtcontainer. In den Fenstern hängen blaue Tücher. Zwei klapprige Drohnen kreisen über kleinen Tiergehegen aus Netzstoff. Die Erde hier ist heller, fast sandweiss – ungewöhnlich für die Gegend.

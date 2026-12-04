@@ -7,12 +7,12 @@ Collected from `documentation/` (the `_archive-ichbinnand/` folder was left out)
 - [x] `abenteuer/schnellstarter.md`: only a heading and `[in Arbeit]`, but it is in the nav.
 - [x] `kadettschaft/ausruestung/anzuege.md:68`: section **Arbeitsanzüge** says `[in Arbeit]`.
 - [x] `kultur/musik/musik.md:3`: `[in Arbeit]`. So far only the Dünenhorn and the songs.
-- [ ] `welt/bromsal/bromsal.md:35`: **Tempel-Fenster** says `[in Arbeit]`. Zyklus 1 is a raw list. Field 9 is still `leeres Feld (offen für Zukunft)` (line 119).
-- [ ] `welt/bromsal/granaten-fertigung.md:5`: `[in Arbeit]`. The rest is under "Notizen" and needs writing up as text.
-- [ ] Suit stubs (image + heading only, no text):
+- [x] `welt/bromsal/bromsal.md:35`: **Tempel-Fenster** says `[in Arbeit]`. Zyklus 1 is a raw list. Field 9 is still `leeres Feld (offen für Zukunft)` (line 119).
+- [x] `welt/bromsal/granaten-fertigung.md:5`: `[in Arbeit]`. The rest is under "Notizen" and needs writing up as text.
+- [x] Suit stubs (image + heading only, no text):
   - `anzuege/scuba-tiefen.md`, `scuba-klein.md`, `bord-anzug.md`, `terra-prototyp.md`, `eva-standard.md`, `kadett-standard.md`, `kadett-anzug-typ-k-1r.md`
   - one sentence each: `eva-bord-marser-helm.md`, `eva-bord-iin-helm.md`, `soldat-kommunikationsmodul.md`
-- [ ] `welt/geographie/noctis-labyrinthus.md`: brainstorm notes ("Was ist das? / Warum extrem passend:"), not finished text yet.
+- [x] `welt/geographie/noctis-labyrinthus.md`: brainstorm notes ("Was ist das? / Warum extrem passend:"), not finished text yet.
 
 ## 2. Open questions and unfinished sentences
 

@@ -1,10 +1,10 @@
 # Granaten-Fabrik / Fertigungsmaterialien
 
-In Bromsal wurde in der Lagerhalle am alten Raumhafen eine behelfsmässige Fertigungsanlage für Granaten eingerichtet.
+In Bromsal wurde in der Lagerhalle am alten Lufthafen eine behelfsmässige Fertigungsanlage für Granaten eingerichtet.
 
 [in Arbeit]
 
-## Notizen
+## Gegenstände in der Fabrik
 
 **ᚠ 🟢 Ungefährliche Dinge (grün markiert, aber wichtig)**
 

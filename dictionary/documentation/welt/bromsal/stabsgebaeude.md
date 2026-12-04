@@ -1,8 +1,8 @@
-## Das Stabsgebäude am Raumhafen
+## Das Stabsgebäude am Lufthafen
 
 ![stabsgebaeude.jpeg](_images%2Fstabsgebaeude.jpeg)
 
-Das Stabsgebäude steht am Rand des Raumhafens. Seine Vorderseite zeigt zur Straße und zum übrigen Raumhafengelände, die Rückseite direkt zum Landefeld. Dort liegen **sechs Landeplätze**, auf denen normalerweise ein bis vier Ornithopter stehen. Durch mehrere kleine Bullaugen in der Rückwand können die Soldaten das Landefeld beobachten.
+Das Stabsgebäude steht am Rand des Lufthafens. Seine Vorderseite zeigt zur Straße und zum übrigen Lufthafengelände, die Rückseite direkt zum Landefeld. Dort liegen **sechs Landeplätze**, auf denen normalerweise ein bis vier Ornithopter stehen. Durch mehrere kleine Bullaugen in der Rückwand können die Soldaten das Landefeld beobachten.
 
 Das Gebäude ist ein typischer **Mars-Rund- bzw. Kuppelbau**: zweiflügelig angelegt, mit einem mittigen Eingang und einem leicht gewölbten Dach. Es wirkt zweckmäßig und solide, aber schon etwas alt. An der Fassade finden sich Reparaturstellen, nachträglich eingesetzte Leitungen und unterschiedlich gefärbte Platten.
 
@@ -13,7 +13,7 @@ Der mittige Eingang liegt zwischen den beiden Gebäudeflügeln. Zwei Wachmarser 
 Die beiden sind schon lange im Dienst und nehmen ihre Aufgabe sehr ernst – allerdings auf unterschiedliche Weise:
 
 - **Gruls** – breitschultrig, wortkarg und misstrauisch. Er kontrolliert Ausweise grundsätzlich zweimal.
-- **Teran** – etwas dünner und redseliger. Er kennt gefühlt jeden Soldaten am Raumhafen und kommentiert gerne, welcher Ornithopter gerade landet.
+- **Teran** – etwas dünner und redseliger. Er kennt gefühlt jeden Soldaten am Lufthafen und kommentiert gerne, welcher Ornithopter gerade landet.
 
 Beide tragen einfache Mars-Schutzanzüge mit Dienstabzeichen, Funkgerät und Seitenwaffe. Bei ungewöhnlichen Besuchern werden sie sofort aufmerksam.
 
@@ -63,7 +63,7 @@ Der Schreibtisch ist übersät mit Stempeln, Klemmbrettern und halb ausgetrunken
 
 Das Funkbüro ist das technische Zentrum des Gebäudes. Mehrere Funkgeräte stehen auf einem langen Tisch, Kabel führen zu Antennen auf dem Dach.
 
-Hier laufen Meldungen vom Raumhafen, vom WEL und von anderen militärischen Stellen ein.
+Hier laufen Meldungen vom Lufthafen, vom WEL und von anderen militärischen Stellen ein.
 
 **Benutzer:** Gefreiter **Teran**, wenn er nicht gerade Wache steht.
 
@@ -75,7 +75,7 @@ Niemand weiß genau, wer den Zettel geschrieben hat.
 
 ### 3. Einsatz- und Kartenbüro
 
-An den Wänden hängen Karten des Raumhafens und der Umgebung. Eine große Karte zeigt das Gelände rund um die **PFA**.
+An den Wänden hängen Karten des Lufthafens und der Umgebung. Eine große Karte zeigt das Gelände rund um die **PFA**.
 
 Auf einem Tisch liegen Marskarten, Fähnchen und kleine Markierungssteine.
 

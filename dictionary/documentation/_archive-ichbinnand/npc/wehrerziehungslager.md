@@ -35,7 +35,7 @@ Halo (li), Nand (re)
   Inspektor kommt
 * Solan und Brumsen
     * Solan liebt Brumsen und den Hinog, den diese herstellen
-    * unterhält Brumsenstöcke auf dem Areal des Alten Raumhafens
+    * unterhält Brumsenstöcke auf dem Areal des Alten Lufthafens
     * je nachdem, was die Kadetten angestellt haben, kööönnten die Brumsen auch mal tot sein und sie muss sich neue besorgen
 
 ### 5. Furiermeister Kelv

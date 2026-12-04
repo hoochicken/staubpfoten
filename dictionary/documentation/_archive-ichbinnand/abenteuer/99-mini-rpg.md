@@ -6,7 +6,7 @@ Wenn du magst, kannst du dir Stift und Papier zurechtlegen und für dich oder di
 
 ## Präambel
 
-Würfle mit dem W6 zunächst deine Spezies aus. Beispiel: Das Würfelergebnis ist eine 4, also bist du Titan. 
+Würfle mit dem W6 zunächst deine Spezies aus. Beispiel: Das Würfelergebnis ist eine 4, also bist du Titan.
 
 Besonderheit: Wenn du eine 6 würfelst, würfle erneut. Fällt erneut eine 6, so nimm das Ergebnis, was unter 6-6 eingetragen ist. Im Falle det Spezies wärst du dann eine Zippelgusse.
 
@@ -91,7 +91,7 @@ Die meisten Personen, die du auf dem Mars triffst werden Marser sein. Hast Du Lu
 | 3           | Schule |
 | 4           | Agrar-Anlage |
 | 5           | LT-Tunnel   |
-| 6           | Raumhafen, Güter-Umschlagplatz  |
+| 6           | Lufthafen, Güter-Umschlagplatz  |
 | 6-6         | Planetoformanlage  |
 
 ## Queste

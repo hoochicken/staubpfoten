@@ -40,13 +40,13 @@
 
 **4.Wehrertüchtigungslager (WEL)**
 – Ausbildungsstätte der MZ-Kadetten
-– Befindet sich auf Gelände eines alten Raumhafens
+– Befindet sich auf Gelände eines alten Lufthafens
 – Ausstattung:
     * Exerzierplatz
     * Modularfaust mit Nachtigallerator (HR-Port)
     * Brumsenstöcke
     * Lagerhalle, Proviantzelt, Wachhäuschen, Verwaltungsgebäude
-    * Raumhafen-Landeplatz
+    * Lufthafen-Landeplatz
     * Umgeben von Höfen (z. B. Hof von Krop Orbs Eltern)
     * Plötzenweide im Süden
 
@@ -59,7 +59,7 @@
 
 ![Karte des Wehrertüchtigungslagers und Umgebung](_images/karten/wehr-erziehungs-lager-und-umgebung.png)
 
-* **Wehrerzieungslager**: grosses Gelände auf Teilen des ehemaligen Raumhafens
+* **Wehrerzieungslager**: grosses Gelände auf Teilen des ehemaligen Lufthafens
 * **Bauernhöfe** (in südlicher Richtung)
     * Hof von Krop Orbs Eltern: Ein aus Blechteilen zusammengeschweisster Bauernhof mit rötlicher Schutzlackierung. Im Hof wachsen Marswurzeln aus künstlich bewässerten Rillen. Über allem liegt ein bronzefarbener Solarschirm. Ein Generator surrt freundlich.
     * Hof von Brul Eryns Eltern: Hellgelber Anbau an einem alten Frachtcontainer. In den Fenstern hängen blaue Tücher. Zwei klapprige Drohnen kreisen über kleinen Tiergehegen aus Netzstoff. Die Erde hier ist heller, fast sandweiss – ungewöhnlich für die Gegend.
@@ -67,7 +67,7 @@
 
 🛡️ Wehrertüchtigungslager (WEL)
 
-– Gelegen auf altem Raumhafen-Areal
+– Gelegen auf altem Lufthafen-Areal
 – Ausbildungsort der MZ-Kadetten
 – Umgebung landwirtschaftlich geprägt
 
@@ -88,19 +88,19 @@ Umliegende Bauernhöfe:
 
 - z. B. Hof von Brul Eryn oder Krop Orbs Eltern
 
-## Wehrertüchtigungslager und Alter Raumhafen
+## Wehrertüchtigungslager und Alter Lufthafen
 
-![Karte des Wehrertüchtigungslagers und Alter Raumhafen](_images/karten/wehrerziehungslager-und-alter-raumhafen.png)
+![Karte des Wehrertüchtigungslagers und Alter Lufthafen](_images/karten/wehrerziehungslager-und-alter-raumhafen.png)
 
 * **Exerzierplatz**: Ein staubiger, ockerfarbener Platz mit aufgesprungenem Boden. Weisse Kreidelinien markieren Marschwege. Rote Fähnchen flattern an krummen Metallpfählen. In der Ferne glühen rostige Lautsprecher im grellen Sonnenlicht.
 * **Modularfaust mit Nachtigallerator (HR-Port)**: Graublauer Kuppelbau mit leuchtenden Sensorstreifen in Orange. Der Nachtigallerator brummt leise – wie ein schnarchender Vogel. Zwei Hebrobotos stehen am Port:
     * Klein & Neu: mattweiss mit blauen Lichtaugen.
     * Gross & Alt: rostrot, wuchtig, mit abgeplatztem Lack und einem langsam mahlenden Arm.
-* **Stabscontainer & Schrottfeld**: Der Stabscontainer ist ockerrot, mit einer grellgelben Tür und Funkantenne. Daneben: das Schrottfeld. Alte Raumschiffteile liegen unter der roten Marskruste wie Knochen. Vieles glitzert silbern oder ist mit lila Rost überzogen – Relikte vom alten Raumhafen.
+* **Stabscontainer & Schrottfeld**: Der Stabscontainer ist ockerrot, mit einer grellgelben Tür und Funkantenne. Daneben: das Schrottfeld. Alte Raumschiffteile liegen unter der roten Marskruste wie Knochen. Vieles glitzert silbern oder ist mit lila Rost überzogen – Relikte vom alten Lufthafen.
 * **Wachhäuschen**: Ein kleiner, würfelförmiger Posten aus sandfarbenem Komposit. Innen blinkt ein grünes Display. Aussen hängt eine zerschlissene Flagge. Ein übergrosser Helm liegt auf der Fensterbank – wohl vergessen.
-* **Landeplatz des alten Raumhafens**: Graubraune Betonplatten mit ausgebleichten Futhark-Zeichen, die unter dem Staub hervorblitzen. Zwischen den Rissen summen die Brumsenstöcke – dunkelviolett-glänzende Bienenröhren mit wächsernen Ringen, aus denen warmer Duft aufsteigt.
+* **Landeplatz des alten Lufthafens**: Graubraune Betonplatten mit ausgebleichten Futhark-Zeichen, die unter dem Staub hervorblitzen. Zwischen den Rissen summen die Brumsenstöcke – dunkelviolett-glänzende Bienenröhren mit wächsernen Ringen, aus denen warmer Duft aufsteigt.
 * **Verwaltungsgebäude**: Reinweisser Blockbau mit spiegelnden Fenstern und blauen Leuchtstreifen. Zwei echte Soldaten stehen davor – grün-grau uniformiert, mit goldenen Rangabzeichen. Das Gebäude strahlt Ordnung, aber auch Angst aus.
-* **Lagerhalle des alten Raumhafens**: Breite Halle mit rostigen Wänden, die im Sonnenlicht orange schimmern. Drinnen stehen nur noch drei Container:
+* **Lagerhalle des alten Lufthafens**: Breite Halle mit rostigen Wänden, die im Sonnenlicht orange schimmern. Drinnen stehen nur noch drei Container:
     * Einer enthält vergilbte Marskarten und zerknickte Raumanzüge
     * Einer ist mit Werkzeugresten und Stuhlteilen gefüllt
     * Der dritte ist verschlossen, mit einem alten Symbol in Silber und Schwarz

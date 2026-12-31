@@ -509,355 +509,363 @@
          <lastmod>2026-12-31</lastmod>
     </url>
     <url>
-         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/01-intro/00-aufbau/</loc>
+         <loc>http://127.0.0.1:8000/medizin/krankheiten/</loc>
          <lastmod>2026-12-31</lastmod>
     </url>
     <url>
-         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/01-intro/00-erste-hilfe/</loc>
+         <loc>http://127.0.0.1:8000/medizin/anatomie/atmung-herz/atmung/</loc>
          <lastmod>2026-12-31</lastmod>
     </url>
     <url>
-         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/01-intro/00-notfallregeln/</loc>
+         <loc>http://127.0.0.1:8000/medizin/anatomie/atmung-herz/blut-gefaesse-herz-kreislauf/</loc>
          <lastmod>2026-12-31</lastmod>
     </url>
     <url>
-         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/01-intro/01-sichern/</loc>
+         <loc>http://127.0.0.1:8000/medizin/anatomie/atmung-herz/fragen/</loc>
          <lastmod>2026-12-31</lastmod>
     </url>
     <url>
-         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/01-intro/02-pruefen/</loc>
+         <loc>http://127.0.0.1:8000/medizin/anatomie/atmung-herz/kinder-saeuglinge/</loc>
          <lastmod>2026-12-31</lastmod>
     </url>
     <url>
-         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/01-intro/03-rufen/</loc>
+         <loc>http://127.0.0.1:8000/medizin/anatomie/atmung-herz/skelett-muskulatur-gelenke/</loc>
          <lastmod>2026-12-31</lastmod>
     </url>
     <url>
-         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/01-intro/04-lagerung/</loc>
+         <loc>http://127.0.0.1:8000/medizin/anatomie/bauchorgane/leber-galle/</loc>
          <lastmod>2026-12-31</lastmod>
     </url>
     <url>
-         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/01-intro/05-verbinden/</loc>
+         <loc>http://127.0.0.1:8000/medizin/anatomie/bauchorgane/niere-harnblase/</loc>
          <lastmod>2026-12-31</lastmod>
     </url>
     <url>
-         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/01-intro/06-betreuung/</loc>
+         <loc>http://127.0.0.1:8000/medizin/anatomie/bauchorgane/verdauung/</loc>
          <lastmod>2026-12-31</lastmod>
     </url>
     <url>
-         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/01-intro/07-waermeerhalt/</loc>
+         <loc>http://127.0.0.1:8000/medizin/anatomie/blut-gefaesse-herz-kreislauf/blut/</loc>
          <lastmod>2026-12-31</lastmod>
     </url>
     <url>
-         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/02-anatomie/atmung-herz/atmung/</loc>
+         <loc>http://127.0.0.1:8000/medizin/anatomie/blut-gefaesse-herz-kreislauf/blutgefaesse/</loc>
          <lastmod>2026-12-31</lastmod>
     </url>
     <url>
-         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/02-anatomie/atmung-herz/blut-gefaesse-herz-kreislauf/</loc>
+         <loc>http://127.0.0.1:8000/medizin/anatomie/blut-gefaesse-herz-kreislauf/herz/</loc>
          <lastmod>2026-12-31</lastmod>
     </url>
     <url>
-         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/02-anatomie/atmung-herz/fragen/</loc>
+         <loc>http://127.0.0.1:8000/medizin/anatomie/blut-gefaesse-herz-kreislauf/kreislaufsysteme/</loc>
          <lastmod>2026-12-31</lastmod>
     </url>
     <url>
-         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/02-anatomie/atmung-herz/kinder-saeuglinge/</loc>
+         <loc>http://127.0.0.1:8000/medizin/anatomie/gehirn-nervensystem/gehirn/</loc>
          <lastmod>2026-12-31</lastmod>
     </url>
     <url>
-         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/02-anatomie/atmung-herz/skelett-muskulatur-gelenke/</loc>
+         <loc>http://127.0.0.1:8000/medizin/anatomie/gehirn-nervensystem/nervensystem/</loc>
          <lastmod>2026-12-31</lastmod>
     </url>
     <url>
-         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/02-anatomie/bauchorgane/leber-galle/</loc>
+         <loc>http://127.0.0.1:8000/medizin/anatomie/gehirn-nervensystem/sympatikus-parasympatikus/</loc>
          <lastmod>2026-12-31</lastmod>
     </url>
     <url>
-         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/02-anatomie/bauchorgane/niere-harnblase/</loc>
+         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/01-grundbegriffe/01-notfallbild/</loc>
          <lastmod>2026-12-31</lastmod>
     </url>
     <url>
-         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/02-anatomie/bauchorgane/verdauung/</loc>
+         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/01-grundbegriffe/02-abcde-schema/</loc>
          <lastmod>2026-12-31</lastmod>
     </url>
     <url>
-         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/02-anatomie/blut-gefaesse-herz-kreislauf/blut/</loc>
+         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/01-grundbegriffe/03-notfall-regeln/</loc>
          <lastmod>2026-12-31</lastmod>
     </url>
     <url>
-         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/02-anatomie/blut-gefaesse-herz-kreislauf/blutgefaesse/</loc>
+         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/01-grundbegriffe/bewusstsein/</loc>
          <lastmod>2026-12-31</lastmod>
     </url>
     <url>
-         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/02-anatomie/blut-gefaesse-herz-kreislauf/herz/</loc>
+         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/01-grundbegriffe/lagern/</loc>
          <lastmod>2026-12-31</lastmod>
     </url>
     <url>
-         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/02-anatomie/blut-gefaesse-herz-kreislauf/kreislaufsysteme/</loc>
+         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/01-grundbegriffe/notfallbild-blanko/</loc>
          <lastmod>2026-12-31</lastmod>
     </url>
     <url>
-         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/02-anatomie/gehirn-nervensystem/gehirn/</loc>
+         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/01-grundbegriffe/notfallbilder-medien-bare/</loc>
          <lastmod>2026-12-31</lastmod>
     </url>
     <url>
-         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/02-anatomie/gehirn-nervensystem/nervensystem/</loc>
+         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/01-grundbegriffe/pruefen/</loc>
          <lastmod>2026-12-31</lastmod>
     </url>
     <url>
-         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/02-anatomie/gehirn-nervensystem/sympatikus-parasympatikus/</loc>
+         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/01-grundbegriffe/rufen/</loc>
          <lastmod>2026-12-31</lastmod>
     </url>
     <url>
-         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/03-notfall-massnahmen/01-grundbegriffe/01-notfallbild/</loc>
+         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/01-grundbegriffe/schock/</loc>
          <lastmod>2026-12-31</lastmod>
     </url>
     <url>
-         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/03-notfall-massnahmen/01-grundbegriffe/02-abcde-schema/</loc>
+         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/01-grundbegriffe/schocklage/</loc>
          <lastmod>2026-12-31</lastmod>
     </url>
     <url>
-         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/03-notfall-massnahmen/01-grundbegriffe/03-notfall-regeln/</loc>
+         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/01-grundbegriffe/verbandskasten/</loc>
          <lastmod>2026-12-31</lastmod>
     </url>
     <url>
-         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/03-notfall-massnahmen/01-grundbegriffe/bewusstsein/</loc>
+         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/01-grundbegriffe/verbinden/</loc>
          <lastmod>2026-12-31</lastmod>
     </url>
     <url>
-         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/03-notfall-massnahmen/01-grundbegriffe/lagern/</loc>
+         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/01-grundbegriffe/vitalparameter/</loc>
          <lastmod>2026-12-31</lastmod>
     </url>
     <url>
-         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/03-notfall-massnahmen/01-grundbegriffe/notfallbild-blanko/</loc>
+         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/01-grundbegriffe/wundarten/</loc>
          <lastmod>2026-12-31</lastmod>
     </url>
     <url>
-         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/03-notfall-massnahmen/01-grundbegriffe/notfallbilder-medien-bare/</loc>
+         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/02-basis/01-stabile-seitenlage/</loc>
          <lastmod>2026-12-31</lastmod>
     </url>
     <url>
-         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/03-notfall-massnahmen/01-grundbegriffe/pruefen/</loc>
+         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/02-basis/02-herz-lungen-wiederbelebung/</loc>
          <lastmod>2026-12-31</lastmod>
     </url>
     <url>
-         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/03-notfall-massnahmen/01-grundbegriffe/rufen/</loc>
+         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/02-basis/03-rettungsgriff/</loc>
          <lastmod>2026-12-31</lastmod>
     </url>
     <url>
-         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/03-notfall-massnahmen/01-grundbegriffe/schock/</loc>
+         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/02-basis/04-helmabnahme/</loc>
          <lastmod>2026-12-31</lastmod>
     </url>
     <url>
-         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/03-notfall-massnahmen/01-grundbegriffe/schocklage/</loc>
+         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/02-basis/05-ruhigstellung/</loc>
          <lastmod>2026-12-31</lastmod>
     </url>
     <url>
-         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/03-notfall-massnahmen/01-grundbegriffe/verbandskasten/</loc>
+         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/02-basis/06-druckverband/</loc>
          <lastmod>2026-12-31</lastmod>
     </url>
     <url>
-         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/03-notfall-massnahmen/01-grundbegriffe/verbinden/</loc>
+         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/02-basis/amputation/</loc>
          <lastmod>2026-12-31</lastmod>
     </url>
     <url>
-         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/03-notfall-massnahmen/01-grundbegriffe/vitalparameter/</loc>
+         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/02-basis/asthma/</loc>
          <lastmod>2026-12-31</lastmod>
     </url>
     <url>
-         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/03-notfall-massnahmen/01-grundbegriffe/wundarten/</loc>
+         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/02-basis/fremdkoerper-in-wunde/</loc>
          <lastmod>2026-12-31</lastmod>
     </url>
     <url>
-         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/03-notfall-massnahmen/02-basis/01-stabile-seitenlage/</loc>
+         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/02-basis/herzinfarkt/</loc>
          <lastmod>2026-12-31</lastmod>
     </url>
     <url>
-         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/03-notfall-massnahmen/02-basis/02-herz-lungen-wiederbelebung/</loc>
+         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/02-basis/nasenbluten/</loc>
          <lastmod>2026-12-31</lastmod>
     </url>
     <url>
-         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/03-notfall-massnahmen/02-basis/03-rettungsgriff/</loc>
+         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/02-basis/schlaganfall/</loc>
          <lastmod>2026-12-31</lastmod>
     </url>
     <url>
-         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/03-notfall-massnahmen/02-basis/04-helmabnahme/</loc>
+         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/03-spezial/diabetes-unterzucker/</loc>
          <lastmod>2026-12-31</lastmod>
     </url>
     <url>
-         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/03-notfall-massnahmen/02-basis/05-ruhigstellung/</loc>
+         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/03-spezial/erfrierung/</loc>
          <lastmod>2026-12-31</lastmod>
     </url>
     <url>
-         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/03-notfall-massnahmen/02-basis/06-druckverband/</loc>
+         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/03-spezial/fremdkoerper-in-luftroehe-speiseroehre/</loc>
          <lastmod>2026-12-31</lastmod>
     </url>
     <url>
-         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/03-notfall-massnahmen/02-basis/amputation/</loc>
+         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/03-spezial/hitzeerschoepfung/</loc>
          <lastmod>2026-12-31</lastmod>
     </url>
     <url>
-         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/03-notfall-massnahmen/02-basis/asthma/</loc>
+         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/03-spezial/hitzeschlag/</loc>
          <lastmod>2026-12-31</lastmod>
     </url>
     <url>
-         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/03-notfall-massnahmen/02-basis/fremdkoerper-in-wunde/</loc>
+         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/03-spezial/insektenstich-im-rachenraum/</loc>
          <lastmod>2026-12-31</lastmod>
     </url>
     <url>
-         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/03-notfall-massnahmen/02-basis/herzinfarkt/</loc>
+         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/03-spezial/krampfanfall/</loc>
          <lastmod>2026-12-31</lastmod>
     </url>
     <url>
-         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/03-notfall-massnahmen/02-basis/nasenbluten/</loc>
+         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/03-spezial/sonnenenstich/</loc>
          <lastmod>2026-12-31</lastmod>
     </url>
     <url>
-         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/03-notfall-massnahmen/02-basis/schlaganfall/</loc>
+         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/03-spezial/stromunfall/</loc>
          <lastmod>2026-12-31</lastmod>
     </url>
     <url>
-         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/03-notfall-massnahmen/03-spezial/diabetes-unterzucker/</loc>
+         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/03-spezial/unterkuehlung/</loc>
          <lastmod>2026-12-31</lastmod>
     </url>
     <url>
-         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/03-notfall-massnahmen/03-spezial/erfrierung/</loc>
+         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/03-spezial/veraetzung-atemweg/</loc>
          <lastmod>2026-12-31</lastmod>
     </url>
     <url>
-         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/03-notfall-massnahmen/03-spezial/fremdkoerper-in-luftroehe-speiseroehre/</loc>
+         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/03-spezial/veraetzung-auge/</loc>
          <lastmod>2026-12-31</lastmod>
     </url>
     <url>
-         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/03-notfall-massnahmen/03-spezial/hitzeerschoepfung/</loc>
+         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/03-spezial/veraetzung-haut/</loc>
          <lastmod>2026-12-31</lastmod>
     </url>
     <url>
-         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/03-notfall-massnahmen/03-spezial/hitzeschlag/</loc>
+         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/03-spezial/verbrennung/</loc>
          <lastmod>2026-12-31</lastmod>
     </url>
     <url>
-         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/03-notfall-massnahmen/03-spezial/insektenstich-im-rachenraum/</loc>
+         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/03-spezial/vergiftung/</loc>
          <lastmod>2026-12-31</lastmod>
     </url>
     <url>
-         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/03-notfall-massnahmen/03-spezial/krampfanfall/</loc>
+         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/04-sani-zusatz/_misc/</loc>
          <lastmod>2026-12-31</lastmod>
     </url>
     <url>
-         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/03-notfall-massnahmen/03-spezial/sonnenenstich/</loc>
+         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/04-sani-zusatz/arm-hand-schl%C3%BCsselbein-bruch/</loc>
          <lastmod>2026-12-31</lastmod>
     </url>
     <url>
-         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/03-notfall-massnahmen/03-spezial/stromunfall/</loc>
+         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/04-sani-zusatz/atemwegsverlegung/</loc>
          <lastmod>2026-12-31</lastmod>
     </url>
     <url>
-         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/03-notfall-massnahmen/03-spezial/unterkuehlung/</loc>
+         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/04-sani-zusatz/atmung/</loc>
          <lastmod>2026-12-31</lastmod>
     </url>
     <url>
-         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/03-notfall-massnahmen/03-spezial/veraetzung-atemweg/</loc>
+         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/04-sani-zusatz/bauchverletzung/</loc>
          <lastmod>2026-12-31</lastmod>
     </url>
     <url>
-         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/03-notfall-massnahmen/03-spezial/veraetzung-auge/</loc>
+         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/04-sani-zusatz/beckenverletzung/</loc>
          <lastmod>2026-12-31</lastmod>
     </url>
     <url>
-         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/03-notfall-massnahmen/03-spezial/veraetzung-haut/</loc>
+         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/04-sani-zusatz/beinbruch/</loc>
          <lastmod>2026-12-31</lastmod>
     </url>
     <url>
-         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/03-notfall-massnahmen/03-spezial/verbrennung/</loc>
+         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/04-sani-zusatz/betreuen/</loc>
          <lastmod>2026-12-31</lastmod>
     </url>
     <url>
-         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/03-notfall-massnahmen/03-spezial/vergiftung/</loc>
+         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/04-sani-zusatz/bewusstlosigkeit/</loc>
          <lastmod>2026-12-31</lastmod>
     </url>
     <url>
-         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/03-notfall-massnahmen/04-sani-zusatz/_misc/</loc>
+         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/04-sani-zusatz/erbrechen/</loc>
          <lastmod>2026-12-31</lastmod>
     </url>
     <url>
-         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/03-notfall-massnahmen/04-sani-zusatz/arm-hand-schl%C3%BCsselbein-bruch/</loc>
+         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/04-sani-zusatz/fremdkoerper-im-auge/</loc>
          <lastmod>2026-12-31</lastmod>
     </url>
     <url>
-         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/03-notfall-massnahmen/04-sani-zusatz/atemwegsverlegung/</loc>
+         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/04-sani-zusatz/knochen-und-gelenk-verletzung/</loc>
          <lastmod>2026-12-31</lastmod>
     </url>
     <url>
-         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/03-notfall-massnahmen/04-sani-zusatz/atmung/</loc>
+         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/04-sani-zusatz/kopfverletzung/</loc>
          <lastmod>2026-12-31</lastmod>
     </url>
     <url>
-         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/03-notfall-massnahmen/04-sani-zusatz/bauchverletzung/</loc>
+         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/04-sani-zusatz/lebensbedrohliche-arm-und-bein-verletzung/</loc>
          <lastmod>2026-12-31</lastmod>
     </url>
     <url>
-         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/03-notfall-massnahmen/04-sani-zusatz/beckenverletzung/</loc>
+         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/04-sani-zusatz/mehr-tun/</loc>
          <lastmod>2026-12-31</lastmod>
     </url>
     <url>
-         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/03-notfall-massnahmen/04-sani-zusatz/beinbruch/</loc>
+         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/04-sani-zusatz/pneumothorax/</loc>
          <lastmod>2026-12-31</lastmod>
     </url>
     <url>
-         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/03-notfall-massnahmen/04-sani-zusatz/betreuen/</loc>
+         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/04-sani-zusatz/schwangerschaft/</loc>
          <lastmod>2026-12-31</lastmod>
     </url>
     <url>
-         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/03-notfall-massnahmen/04-sani-zusatz/bewusstlosigkeit/</loc>
+         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/04-sani-zusatz/schwanzbruch/</loc>
          <lastmod>2026-12-31</lastmod>
     </url>
     <url>
-         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/03-notfall-massnahmen/04-sani-zusatz/erbrechen/</loc>
+         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/04-sani-zusatz/sichern/</loc>
          <lastmod>2026-12-31</lastmod>
     </url>
     <url>
-         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/03-notfall-massnahmen/04-sani-zusatz/fremdkoerper-im-auge/</loc>
+         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/04-sani-zusatz/synkope/</loc>
          <lastmod>2026-12-31</lastmod>
     </url>
     <url>
-         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/03-notfall-massnahmen/04-sani-zusatz/knochen-und-gelenk-verletzung/</loc>
+         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/04-sani-zusatz/temperatur-regeln/</loc>
          <lastmod>2026-12-31</lastmod>
     </url>
     <url>
-         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/03-notfall-massnahmen/04-sani-zusatz/kopfverletzung/</loc>
+         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/04-sani-zusatz/wirbelsaeulenverletzung/</loc>
          <lastmod>2026-12-31</lastmod>
     </url>
     <url>
-         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/03-notfall-massnahmen/04-sani-zusatz/lebensbedrohliche-arm-und-bein-verletzung/</loc>
+         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/intro/00-aufbau/</loc>
          <lastmod>2026-12-31</lastmod>
     </url>
     <url>
-         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/03-notfall-massnahmen/04-sani-zusatz/mehr-tun/</loc>
+         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/intro/00-erste-hilfe/</loc>
          <lastmod>2026-12-31</lastmod>
     </url>
     <url>
-         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/03-notfall-massnahmen/04-sani-zusatz/pneumothorax/</loc>
+         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/intro/00-notfallregeln/</loc>
          <lastmod>2026-12-31</lastmod>
     </url>
     <url>
-         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/03-notfall-massnahmen/04-sani-zusatz/schwangerschaft/</loc>
+         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/intro/01-sichern/</loc>
          <lastmod>2026-12-31</lastmod>
     </url>
     <url>
-         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/03-notfall-massnahmen/04-sani-zusatz/sichern/</loc>
+         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/intro/02-pruefen/</loc>
          <lastmod>2026-12-31</lastmod>
     </url>
     <url>
-         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/03-notfall-massnahmen/04-sani-zusatz/synkope/</loc>
+         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/intro/03-rufen/</loc>
          <lastmod>2026-12-31</lastmod>
     </url>
     <url>
-         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/03-notfall-massnahmen/04-sani-zusatz/temperatur-regeln/</loc>
+         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/intro/04-lagerung/</loc>
          <lastmod>2026-12-31</lastmod>
     </url>
     <url>
-         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/03-notfall-massnahmen/04-sani-zusatz/wirbelsaeulenverletzung/</loc>
+         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/intro/05-verbinden/</loc>
+         <lastmod>2026-12-31</lastmod>
+    </url>
+    <url>
+         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/intro/06-betreuung/</loc>
+         <lastmod>2026-12-31</lastmod>
+    </url>
+    <url>
+         <loc>http://127.0.0.1:8000/medizin/erste-hilfe/intro/07-waermeerhalt/</loc>
          <lastmod>2026-12-31</lastmod>
     </url>
     <url>

@@ -58,7 +58,7 @@ Die Religion der Marser ist eng mit der Welt der Programmierung verbunden. Aus P
 - **THEN** ist männlich.
 - **ELSE** ist neutral.
 
-Auch andere Befehle besitzen religiöse Bedeutung. Tempel und ihre Fenster können verborgene Symbole enthalten, die auf alte Ereignisse und Geheimnisse hinweisen.
+Auch andere Befehle besitzen religiöse Bedeutung. Tempel und ihre Fenster können verborgene Symbole enthalten, die auf alte Ereignisse und Geheimnisse hinweisen. Mehr dazu auf der Seite [Glauben](../kultur/glauben.md).
 
 ## Technik und Fortbewegung
 

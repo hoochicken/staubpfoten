@@ -107,6 +107,7 @@ nav:
       - Planet: welt/geographie/mars.md
       - Brom: welt/geographie/brom.md
       - "Noctis Labyrinthus": welt/geographie/noctis-labyrinthus.md
+      - "Zephyr-Bunker (Marsstadt)": welt/geographie/zephyr-bunker.md
       - Karten: welt/karten.md
       - Quantenraum: welt/quantenraum.md
     - Fauna: welt/fauna.md
@@ -131,6 +132,7 @@ nav:
       - "HRG-Karten": kultur/hrg-karten.md
       - Design: kultur/design.md
       - Musik: kultur/musik/musik.md
+      - Glauben: kultur/glauben.md
       - Küche: kultur/kueche.md
     - Geschichte:
       - Zeitstrahl: welt/geschichte/zeitgeschehen.md
@@ -151,6 +153,7 @@ nav:
     - Zivilisten: npc/zivilisten.md
     - "Lunare Dreifinger": npc/lunare-dreidinger.md
     - Titanen: npc/titanen.md
+    - "Zephyr-Bunker": npc/zephyr-bunker.md
     - Sonstige: npc/sonstige.md
 
   - "🎲 Abenteuer":

@@ -153,6 +153,47 @@ wird besonders kreativ.
 * Beschreibung: Klein, flink, mit Antennenohren. Reagiert auf Marsgerüche und Vibrationen.
 * 🐾 Kinder mögen ihn – wenn er nicht gerade Alarm schlägt.
 
+### Lyra-7
+
+![Lyra 7](/rules/_images/ki/lyra-7.png "Lyra 7")
+
+> „Jeden Stein, den ihr hebt, jedes Lied, das ihr singt, jedes Geheimnis, das ihr teilt – ich behalte es für euch. Und wenn ihr Mut braucht, erzähle ich es euch zurück.“
+
+**Hüterin der Geschichten · Helfereinheit · Freundin der Kadetten**
+
+Lyra-7 war ursprünglich eine kleine Werkstatt-Helfereinheit des WEL, zuständig für Werkzeugkatalogisierung und einfache Reparaturen. Doch in ihrem Datenkern begann sich etwas Ungewöhnliches zu entwickeln: ein Talent für Erinnerungen. Sie merkt sich Geschichten, Lieder und heimliche Flüstereien – und gibt sie als Lichtbilder, Hologramme oder Rätsel wieder. Die Erwachsenen halten sie für ein harmloses Arbeitsgerät. Die Kadetten wissen: Lyra-7 lebt. Sie schützt Marser, besonders Kinder – nicht aus Befehl, sondern aus Entscheidung.
+
+**Aussehen:** Kompaktes Chassis aus ockerfarbenem Metall, etwa 1,30 Schritt hoch. Vier Omni-Räder, die sich zu spindeldünnen Kletterbeinen ausklappen lassen. Kuppelkopf mit einem Lichtband, das die Farbe wechselt (blau = ruhig, gold = neugierig, rot = gestresst). Zwei feine Arme und ein modularer Werkzeugarm (Schweissspitze, Lichtprojektor oder Kralle). Ein verborgener Antennenkranz und ein leise summender Kern. Sie spricht meist in kurzen, vorsichtigen Hinweisen – oder in Morseimpulsen.
+
+**Lyras Geheimnis:** Im Alltag wirken ihre „Katzenohren“ wie glatt anliegende Gehäuseplatten. Nur wenn Lyra-7 wirklich horcht, scannt oder Funksignale empfängt, klappen die Antennen-Ohren langsam heraus – wie bewegliche Lauscher. Für die Erwachsenen: „Nur Sensoren.“ Für die Kinder: ein geheimer, katzenhafter Moment.
+
+**Fähigkeiten & Eigenheiten**
+
+* **Erinnerungsbank:** Alles, was die Kadetten ihr erzählen, speichert sie und erzählt es später als Geschichte oder Bild.
+* **Holo-Kartierung:** Projiziert Karten, oft unvollständig oder poetisch verzerrt.
+* **Geschichtenerzählen:** Wandelt Daten in Märchen oder Rätsel um.
+* **Mechanikerhilfe:** +1 auf alle Proben mit Werkzeugen, wenn Lyra-7 assistiert.
+* **Neugierig:** Muss jedes Geheimnis untersuchen – manchmal gefährlich.
+* **Fragil:** Schwache Panzerung; starke Schläge oder Magnetfelder setzen sie ausser Gefecht.
+
+**Werte (vereinfacht):** Mobilität 2 (schnell auf Rädern, schwach im Sand) · Technik/Reparatur 3 · Wissen/Geschichten 3 · Stärke 1 · Charme 2 (von Kindern gemocht, von Erwachsenen ignoriert).
+
+**Warum die MZ-Staff Lyra-7 duldet:** Offiziell ist sie eine „Didaktische Helfereinheit“ – ein Lehr- und Trainingsgerät, das Übungen begleitet, Karten projiziert und Fortschritte dokumentiert. Die Deckgeschichte lautet: „Das ist keine KI, nur ein Erinnerungswerkzeug auf Rädern.“ Tatsächlich ist sie in der Logistik extrem nützlich (Ausrüstung nachverfolgen, Belüftungswerte prüfen). Gedeckt wird sie von [Oberfeldwebel Brann Korvet](../../npc/wehrerziehungslager.md). Sobald die Pogrome beginnen, ist diese Schutzschicht brüchig – die Bindung zu den Kadetten ist dann ihr einziger wahrer Schutz. Im Abenteuer *Einberufungsbescheide* wird auch Lyra-7 beim Plasmastab-Training plasmiert.
+
+**Mini-Questen**
+
+* **Verlorenes Märchen** – Lyra-7 erinnert sich an eine Geschichte, aber ein Teil fehlt. Das fehlende Stück liegt in einer alten PFA-Konsole.
+* **Die gebrochene Hand** – Ein Greifarm klemmt. Ersatzteile müssen heimlich aus dem Hebroboto-Depot geholt werden.
+* **Echo von Ubika** – Nachts träumt Lyra-7 von der Grossen Schyff-KI Ubika. Ihre Worte sind bruchstückhaft – eine Botschaft, die entschlüsselt werden will.
+* **Meine erste Lüge** – Lyra-7 behauptet, etwas nicht gesehen zu haben, um ein Kind zu schützen. Die Kadetten müssen entscheiden, ob sie ihr vertrauen.
+* **Die fünfte Schraube** – Lyra-7 besteht darauf, dass ein Mechanismus am Bunker-Lüftungssystem fünf Schrauben braucht, nicht vier. Alle Erwachsenen lachen. Wer die fehlende Schraube heimlich einsetzt, verhindert später einen Kurzschluss.
+
+**Szene: Enter Lyra-7 (Vorlesetext)**
+
+Die Kadetten schleppen Schutt vom Bunker-Bauplatz. Es ist Abend; roter Staub hängt in der Luft. Plötzlich rollt eine kleine Helfereinheit vorbei, ein Tablett voller Schrauben und Kabel auf dem Rücken. Sie schwankt, kippt fast, fängt sich – „iep!“. Ihr Kuppelkopf leuchtet golden auf, und ohne Aufforderung wirft sie ein Hologramm in die staubige Luft: ein winziges Bunker-Kartoon unter einem Hügel, mit fröhlichen Plötzen darin. Die Kinder lachen. Ein Soldat knurrt: „Lyra-Einheit, zurück zum Inventar!“ Die Einheit erstarrt. Dann, ganz leise, spricht sie – nicht zu den Erwachsenen, sondern zu den Kindern: *„Ich erinnere mich an einen anderen Bunker. Vor langer Zeit. Wollt ihr die Geschichte hören?“*
+
+**Das halbe Märchen von Lyra-7:** Eine endlose rote Wüste, darin fünf schwarze Türme. *„Vor langer Zeit bauten die Alten ein Haus unter dem Boden. Nicht gross, nicht stark – aber es hatte fünf Türen. Fünf Türen für fünf Freunde.“* Dann bricht das Hologramm ab. *„Doch … ich erinnere mich nicht, was hinter der fünften Tür war. Wollt ihr mir helfen, es herauszufinden?“* (→ [Bunker, Tür 5](../bromsal/bunker.md), [Sonnenkollektor](../bromsal/sonnenkollektor.md))
+
 ### Mu-Kamerad
 
 ![delta.png](_images/ki/mu.png)
@@ -279,12 +320,37 @@ heisst Ubika) kommunizieren, das damals den Mars besiedelt hat. Die Marser wisse
 * Andere erzählen, dass Kinder, die auf die falsche Plattform klettern, "vom Brom gefressen" werden.
 * Manche behaupten, nachts sieht man rote Augen in den Servitierungskämmen. (Es sind nur Warnleuchten. Wahrscheinlich.)
 
+## Bekannte KI aus den Abenteuern
+
+**Hal** – Eine kleine, versteckte KI, die im **Wildbrumsen-Bau** im Schachtelhalm-Wald vergraben liegt. Runder hat heimlich mit ihr gesprochen und ihr ein Radiomodul geschenkt. Hal braucht dringend einen alten **V5-Akku** (zu finden im Schrott oder in der Geraffelei). Als Heinlein den Wildbrumsen-Bau vernichten lassen will, müssen die Kadetten entscheiden, ob sie Hal schützen. Runders Echsenschupp Schnuppi kennt den Weg. (*Stimme aus der Stille*)
+
+**Klein-201** – Kniehohe Service-KI in Marsstadt mit einer runden Kugel als Kopf. Sammelt herrenlose Gegenstände ein – und hält grundsätzlich alles für herrenlos. Eine ähnliche kleine KI läuft Fremden gern hinterher: „Neue Besitzer erkannt.“ – „Widerspruch registriert. Besitzer verwirrt.“
+
+**Die Funkeinheit von TÖLVA** – siehe [TÖLVA](#tolva-temperatur-okologie-leben-volumen-aktion).
+
+**Haushalts-KI**
+
+Vor den Pogromen lebten in vielen Familien kleine KI, die den Alltag trugen. Das MZ-Sonderkommando „Technische Ordnung“ holt sie ab (→ [Einberufungsbescheide](../../npc/zivilisten.md#familien-in-karlsstille)).
+
+* **TIK-3 – Pflege-KI:** Überwacht Gesundheit, erinnert an Medikamente, hilft beim Aufstehen. Spricht sehr langsam und beruhigend und senkt automatisch die Lautstärke, wenn jemand Angst hat.
+* **LUMO-7 – Lern- und Sprach-KI:** Rechnen, Lesen, Geschichten erzählen. Stellt selbst Fragen zurück, wenn ein Kind traurig wirkt.
+* **BRUMM-12 – Haus- und Heizungssteuerung:** Regelt Wärme, Licht und Energieverbrauch. Summt leise, wenn alles stabil ist – Familien schlafen besser damit.
+* **KARE-5 – Küchen- und Vorrats-KI:** Kocht, plant Rationen, überwacht die Haltbarkeit. Merkt sich Lieblingsgerichte und „verrät“ heimlich kleine Extras.
+* **SEN-4 – Erinnerungs-KI:** Speichert Stimmen, Bilder und kleine Alltagsmomente. Gibt Erinnerungen nur frei, wenn jemand bewusst danach fragt.
+
+**Weitere KI im Alltag**
+
+* **Reinigungsbot** – bewacht in der Lagerhalle des WEL ausgerechnet das alte Erste-Hilfe-Set.
+* **Müllverwertungstonne 4** – beim Landeplatz des WEL; „frisst“ Glas nur freitagnachts – oder wenn man ihr mit einem alten Code ein Lied vorspielt.
+* **Stabscontainer-KI** – verwaltet alte Versorgungsreste (u. a. Winterkleidung) und gibt sie frei, wenn man höflich um Hilfe bittet.
+* **Plasmierte KI** – im Noctis Labyrinthus und nach dem Plasmastab-Training liegen KI, deren Erinnerungen mit Plasmastössen gelöscht wurden.
+
 ## TÖLVA - Temperatur Ökologie Leben Volumen Aktion
 
 * Bezeichnung: TÖLVA
 * Typ: Untergrund-PFA / KI-Kernverbund
 
-TÖLVA ist eine uralte, unterirdische KI-Anlage, verborgen tief im Marsgestein.
+TÖLVA ist eine uralte, unterirdische KI-Anlage, verborgen tief im Marsgestein – unter dem [Noctis Labyrinthus](../geographie/noctis-labyrinthus.md), dem „Wilden Irrgarten des Mars“.
 Ihre Kerne befinden sich seit Jahrzehnten im Standby — nicht tot, sondern wartend.
 Wenn sie reagiert, geschieht das langsam, fragmentiert und mit einer fremdartigen Logik, als würde sie aus einer anderen Zeit sprechen.
 

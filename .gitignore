@@ -3,3 +3,16 @@
 /_video-raw
 /lieder/node_modules
 /.claude/settings.local.json
+/medizin-original
+
+# Files too big for GitHub (>50 MB, checked 2026-12-31)
+/_trailer/test1d-h264.mp4
+/_trailer/lisa-maja/ohne_ausblenden_hinten.mp4
+/_trailer/lisa-maja/encodiert/ohne_ausblenden_hinten.mp4
+/_trailer/staubpfoten-rollenspiel-trailer.mov
+/_trailer/trailer-lisa-fraktur.mov
+/_trailer/trailer-lisa-final.mov
+/_trailer/Timeline 1.mov
+/_trailer/Timeline 1-mit vo.mov
+/_trailer/test1d.mp4
+/_trailer/test1c.mp4

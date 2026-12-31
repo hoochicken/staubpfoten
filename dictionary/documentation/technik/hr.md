@@ -55,6 +55,16 @@ Und wehe, jemand will ihn verschrotten.
 
 „Der funktioniert doch noch!“
 
+## Sonderformen
+
+**Roter und blauer HR im WEL** – siehe [HR-Port](../welt/bromsal/wel.md#der-hr-port).
+
+**Sprint-HR** – schnelle Hebrobotos. Der Schwarze Rüppelgurt nutzt sie für Fluchten: ohne Positionslampen, besetzt mit vermummten Gestalten hinter dunklen Visieren, an der Seite das Tentakel-Symbol.
+
+**HBR-K-12 (Sicherung & Transport)** – Massives Exoskelett mit verstärkten Armen und langsamen, schweren Bewegungen. Wird vom MZ-Sonderkommando „Technische Ordnung“ beim Abholen von KI eingesetzt und trägt einen **Gefangenen-Container**: ei- oder kastenförmig, Metallgitter mit transparenter Front, innen gedämpft, fast gemütlich, mit Anschlüssen für verschiedene KI-Formate. Beim Schliessen brummt er leise. Aufschrift: „Transport – kein Schaden.“ Niemand weiss, wohin er fährt.
+
+**Schläfenstecker** – Gladiator Metz steuert seinen HR direkt über einen Stecker an der Schläfe. Schnell und präzise – und hochgefährlich.
+
 ## Gladiatoren
 
 ::: carousel

@@ -47,6 +47,10 @@ Das heisst: Es kann jederzeit ein neuer Typ oder Prototyp entstehen, wenn du den
 ![LT Sammeldarstellung](/technik/_images/vehikel/lt/lt-sammeldarstellung.jpeg "LT Sammeldarstellung")
 :::
 
+Der Lasttransport ist das wichtigste Fernverkehrsmittel des Mars. Die schweren Züge verkehren regelmässig zwischen den Städten und bestehen aus Personen-, Fracht- und Militärwagen. Sie gelten als zuverlässig, sind jedoch langsam und häufig überfüllt. Kostet Geld – oder List. Besondere Formen sind die **Zahnrad-LT** an den steilen Hängen von Stuttegatte und die **Untergrund-LT** in Marsstadt.
+
+**LT-Port:** Der Bahnhof des Mars. Mehrere Gleise führen durch grosse Hallen und über offene Bahnsteige, auf denen ständig Züge ein- und ausfahren. Neben Fahrgästen werden vor allem Güter, Fahrzeuge und Rohstoffe transportiert. Der grösste ist der **Grosse LT-Knoten** in Marsstadt.
+
 ## Meppelin
 
 ::: carousel
@@ -180,3 +184,28 @@ Kleiner Werkstattwagen voller Werkzeuge und Ersatzteile.
 **Nachteile:**
 - Langsam
 - Ständig geht irgendetwas kaputt
+
+## Öffentlicher Verkehr
+
+**Lufthafen:** Mehrere grosse Landefelder, deren Stellplätze durch riesige Runenzeichen auf dem Boden gekennzeichnet sind. Ein Beobachtungsturm überwacht den Flugbetrieb, Mechaniker und Hebrobotos warten die Ornithopter zwischen den Flügen. Viel Wachpersonal und Militär. Ornithopterflüge gibt es nur in Begleitung Erwachsener – sie kosten Geld oder List.
+
+**Gruppenstrampler-Station:** Die Gruppenstrampler stehen unter einfachen Unterständen bereit, häufig in der Nähe von Schulen, Tempeln oder öffentlichen Plätzen, und können gegen eine geringe Gebühr ausgeliehen werden. Ein Wachmann sammelt das Geld ein. Der Gruppenstrampler fasst bis zu acht Personen, ist ausgesprochen langsam, aber nahezu unkaputtbar – und darum bei Schulklassen und Kadetten beliebt.
+
+**Sonstige Möglichkeiten:** Schusters Rappen, Gehikel, Plötzenkarren, Handlorre, Draisine, Versorgungskonvoi, Werkstattwagen, Müllfahrzeug, (Flug-)Lazarett.
+
+## MZ-Ornithopter „Fliederschweif“
+
+Transport- und Sonderabholungs-Ornithopter des MZ, mit dem Camilla und Wella ins Speziallager gebracht werden.
+
+* Die Flügel schlagen langsam und kraftvoll, wie die eines grossen [Flieders](../welt/fauna.md#flieder).
+* Staubabweiser an den Flügelkanten drücken den roten Sand seitlich weg, statt ihn aufzuwirbeln – leise, kontrolliert, effizient.
+* Innenraum: schmal, kalt, Sitzschalen aus Metallkomposit, Gurte, die zu fest sitzen. Kein Fenster, nur eine schmale Statusanzeige. Es riecht nach Öl und Desinfektionsmittel.
+* An der Tür-Innenseite steht, fast ganz abgeschabt: „Arbeit ist Fürsorge.“
+
+## Farnvehikel der Barben
+
+Ein dreibeiniges Vehikel, das aussieht wie ein umgedrehter Farn. Gut getarnt: Selbst ein Stapel Farnholz kann sich als Farnvehikel entpuppen. Die [Barben](../npc/sonstige.md#barben-in-bromsal) transportieren darin gefesselte Gefangene in einem Käfig – die Fahrt ist holprig (GE-Proben, blaue Flecken).
+
+## Transport-Raupe
+
+Raupenfahrzeug, auf dem Camillas Eiserne Lunge transportiert wird. Gross genug, dass man ein Tor wie das von TÖLVA braucht, um mit ihr hindurchzukommen.

@@ -12,6 +12,10 @@ Ein großer, freundlicher Titan mit gepflegtem Gefieder und sanfter Stimme. Er h
 - Entschuldigt sich sogar, wenn andere ihn anrempeln.
 - Kocht ausgezeichneten Tee.
 
+Sergey lebt und arbeitet auf dem **Hof in Heide** am Rand von Bromsal (→ [Zivilisten](zivilisten.md#hofe-rund-um-bromsal)): Er pflügt die Farnfelder, versorgt die Plötzen, repariert Zäune, Karren und Werkzeuge, verlädt schwere Ernten und hilft bei allem, was „zu schwer für normale Felinen“ ist. Auf dem Hof behauptet jeder, ohne ihn würde der ganze Betrieb innerhalb einer Woche zusammenbrechen.
+
+Gegen Kriegsende landet Sergey im **Zuchthaus Bromsal**. Dort ist er gut gelaunt, voller Galgenhumor, murmelt ab und zu etwas auf Titanisch und verzichtet auf sein Essen zugunsten der Kinder – bis er vor Erschöpfung zusammensackt und gestützt oder getragen werden muss. Er spricht mit russischem Akzent (→ [Kommunikation](../kultur/kommunikation.md)).
+
 **Titanensprüche – von Sergey, dem Lieben**
 
 - **„Работа не волк — в лес не убежит.“**
@@ -43,3 +47,21 @@ Ein großer, freundlicher Titan mit gepflegtem Gefieder und sanfter Stimme. Er h
 
 - **„Если план плохой — называй его военной операцией.“**
   „Wenn der Plan schlecht ist – nenn es Militäroperation.“
+
+## Sergey Welten, der Schlechtgelaunte
+
+Nicht zu verwechseln mit dem lieben Sergey: Auf dem **Hof Welten** arbeitet ein zweiter Titan namens Sergey – gewaltig, mit zerzaustem Gefieder, ständig schlechter Laune und einer Stimme wie ein kaputter Traktor. Er streitet mit jedem über alles. Wer den „richtigen“ Sergey sucht, landet leicht beim falschen.
+
+**Eigenheiten:**
+
+- Brüllt ständig herum.
+- Schimpft über Wetter, Politik und Gemüse.
+- Hat schon drei Zäune zertreten.
+- Droht regelmässig, auszuwandern.
+- Ist trotzdem eigentlich harmlos – und für den Hof unersetzlich.
+
+**Typischer Spruch:** „Alles Idioten! Ausser die Kartoffeln. Die hören wenigstens zu!“
+
+## „Onkel“ Pjotr
+
+Gewaltiger Titan mit grauem Gefieder und gewaltigem Schnabel. Betreibt in Marsstadt eine Suppenküche und nennt jeden unter zwanzig grundsätzlich „Küken“.

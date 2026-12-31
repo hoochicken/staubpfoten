@@ -13,6 +13,8 @@ Blaugras ist eine widerstandsfähige, blaugrün schimmernde Graspflanze, die auf
 
 **Nutzung**: Blaugras ist eine wichtige Futterpflanze für Plötzen. Frisch wird es direkt auf der Weide gefressen, getrocknet lässt es sich gut lagern und transportieren. Auf Bauernhöfen gehört es deshalb zu den wichtigsten Nutzpflanzen.
 
+Auf den Plötzenweiden wächst Blaugras meist durchmischt mit dem noch kräftiger gefärbten **Azurgras** – die Plötzen rupfen beides. Azurgras wird auch auf den Märkten von Bromsal gehandelt; in der Mars-Hymne heisst es: „Rotes Brom, smaragdner Himmel, azuren Gras“.
+
 Blaugrasweiden sind ein wichtiger Bestandteil der marsischen Landwirtschaft. Sie dienen als Futterquelle und prägen das Landschaftsbild rund um viele Höfe und Siedlungen. Gut gepflegte Weiden gelten als Zeichen dafür, dass ein Hof ordentlich geführt wird.
 
 ## Schachtelhalme
@@ -22,6 +24,8 @@ Schachtelhalme besitzen hohe, gegliederte Stängel mit regelmäßig angeordneten
 **Wachstum und Lebensraum**: Schachtelhalme gedeihen besonders gut an feuchten Standorten, etwa entlang von Wasserläufen, in Senken und auf feuchten Wiesen. Dichte Bestände können darauf hinweisen, dass sich Wasser im Boden befindet.
 
 **Nutzung**: Die festen, faserigen Stängel eignen sich zum Flechten, Binden und zur Herstellung einfacher Werkzeuge. Getrocknete Pflanzenteile können außerdem als Einstreu oder Füllmaterial verwendet werden.
+
+**Schachtelhalm-Wald:** Nördlich des WEL-Areals bei Bromsal wächst ein ganzer Wald aus **Riesenschachtelhalmen**; darin liegen der Wildbrumsen-Bau und die PFA Bromsal. Wer gesucht wird, findet zwischen den Halmen Deckung – sogar vor Wärme-Scans. Verschläge und Unterstände werden notdürftig mit Schachtelhalmen gedeckt.
 
 Schachtelhalme sind nützliche Pflanzen für Landwirtschaft und Handwerk. Ihre Bestände bieten kleinen Lebewesen Schutz und helfen den Marsern, feuchte Gebiete zu erkennen.
 
@@ -41,6 +45,12 @@ Marsische Pilze kommen in vielen Formen, Größen und Farben vor. Manche besitze
 **Nutzung**: Bestimmte Arten dienen als Nahrung oder werden für medizinische und technische Zwecke gesammelt. Leuchtende Pilze können als schwache natürliche Lichtquelle genutzt werden.
 
 **Gefahren**: Nicht alle Pilze sind harmlos. Unbekannte Arten können giftig sein, Hautreizungen verursachen oder andere unerwartete Wirkungen haben. Deshalb sollten sie vor der Verwendung untersucht werden.
+
+**Speisepilze vom Hof:** Die Pilze, die auf den Höfen rund um Bromsal angebaut werden, sind **violett** und erinnern an schlabbrige Baumpilze – ohne Stiel, nur Schlabbergewächs. Sie wachsen an grossen, aufgeschichteten **Pilzhügeln**. Zur Ernte seilt man sich an, schneidet die Pilze aus der Wand, schrubbt sie sauber, lässt sie im Korb herunter und lagert sie in der Lagerhalle ein. Daraus wird u. a. **Pilzmehl** gemahlen (→ [Küche](../kultur/kueche.md)). Die Ernte dauert mehrere Tage.
+
+**Dunkler Schimmel:** Manchmal ist die Ernte von dunklem Schimmel befallen. Der Schimmel ist schnell – und kann auch den Anzug befallen.
+
+**Schädlinge:** Alle fünf Jahre fressen [Heroldskäfer](fauna.md#heroldskafer) ganze Pilzfelder kahl.
 
 Pilze spielen eine wichtige Rolle beim Abbau abgestorbener Pflanzen und anderer organischer Stoffe. Zugleich sind sie eine mögliche Nahrungs- und Rohstoffquelle.
 
@@ -64,7 +74,31 @@ Marsische Farne besitzen große, gefiederte Wedel, die dichte grüne Flächen bi
 
 **Nutzung**: Frische Wedel werden als Einstreu verwendet, getrocknete Pflanzenteile dienen als Füllmaterial. Stabile Farnfasern eignen sich zum Flechten von Körben, Matten und Unterständen. Auch kuppelartige Korbbauten können daraus hergestellt werden.
 
+**Farnbast** – Aus den Fasern geflochtene Körbe, Matten und die kuppelförmigen Brumsenstöcke.
+
+**Farnholz** – Das Holz kräftiger Farne. Es wird mit der **Farnsäge** geschlagen, im Farnholzschopf gelagert, verbrannt (sein Rauch besänftigt Brumsen) und für Feste gebraucht. Beim Farnholzschlagen drohen versteckte Bromblasen, aus denen plötzlich Bromdampf austritt.
+
+**Farnriese** – Ein gewaltiger Farn. Stürzt einer um, blockiert er den Weg und muss mit Werkzeug und Teamarbeit zerlegt werden.
+
+**Farnwälder und Farnfelder** – Rund um Heilbromm erstrecken sich gewaltige Farnfelder, Farnfurt liegt an einem „Farnmeer“, und in Marsstadt wachsen im Grossen Farnpark meterhohe Farne. **Achtung:** Farne sind – wie auf Terra – nicht essbar (→ [Küche](../kultur/kueche.md)). Vorsicht: Die [Barben](../npc/sonstige.md#barben-in-bromsal) tarnen ihre Vehikel als Farn.
+
 Farne liefern vielseitiges Baumaterial und bieten kleinen Tieren Schutz. Auf Höfen werden sie gezielt gesammelt und verarbeitet. Besonders kräftige Farnfasern sind für den Bau stabiler Unterstände wertvoll.
+
+## Marswurzeln
+
+Essbare Wurzeln, die als Wurzelgemüse auf vielen Tellern landen. Ausbilderin Fenn backt daraus seltsame Kekse, die sie „Staubmuffin“ nennt.
+
+## Heidekraut
+
+Niedriges, zähes Kraut, das ganze Flächen bedeckt – etwa rund um den Hof in Heide bei Bromsal, wo zwischen Heidekraut und Farnhainen auch Heilpflanzen gezogen werden.
+
+## Marskräuter
+
+Viele Gerichte werden mit Kräutern gewürzt – die Farnfurter Grüne Sosse etwa mit sieben Marskräutern, die Brommkringel aus Heilbromm mit einer bitteren Kräuterkruste.
+
+## Schwarzer Rüppelgurt
+
+Eine unscheinbare, knöchelhohe Marspflanze mit schmalen, tiefschwarzen Blättern und dunkelvioletten Samenständen, die bei Annäherung lautlos zur Seite huscht. Namensgeberin der gleichnamigen Widerstandsgruppe (→ [Rüppelgurtler](../rules/charaktererstellung-rueppelgurt.md)).
 
 ## Jerrybäume
 

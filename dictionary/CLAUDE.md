@@ -51,6 +51,8 @@ from the mkdocs-material boilerplate, not project docs.
 - **Generic masculine, no gender star**: "Spieler", "der Meister" (not "Spieler*innen", "Meister*in").
 - Canon spellings: **Zephyr** (not Zephir), **Wehrertüchtigungslager (WEL)**, Hebroboto/HR, Marser,
   Gladiators **Skorr** and **Zylle** (not Scorr/Zyle).
+- The underground KI facility is always **TÖLVA** – never "VALIS"/"Vallis" (legal reasons),
+  even though old adventure drafts use that name.
 - Dice notation: `1W6`, `2W6`, `½W6`, `1W20`.
 
 ## Markdown conventions

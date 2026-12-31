@@ -71,3 +71,21 @@ Collected from `documentation/` (the `_archive-ichbinnand/` folder was left out)
 - [ ] `welt/bromsal/bromsal.md`: "betseht"
 - [ ] `kadettschaft/allgemein.md:39`: "Die Ausbildungen  findet"
 - [ ] `welt/bromsal/granaten-fertigung.md`: "-**Werkzeugkoffer**" is missing the space after `-`, so it won't render as a list item
+
+## 6. Canon conflicts found in the adventures (`_abenteuer/`)
+
+Found while integrating the adventures into the dictionary – decide and then align all pages:
+
+- [ ] **Furiermeister Kelv vs. Furiermeisterin Anda**: old drafts make Kelv the drill master; the Schnellstarter has Furiermeisterin Anda + Mechaniker Kelv. Dictionary now follows the PDF. Adventure 11 also writes "Kerv".
+- [ ] **Bauer Kropp / "Orb Kropp" / "Krop Orb"**: three spellings for the farmer (and the cadet Orb). Is Orb Kropp's son?
+- [ ] **WEL site**: "ehemaliger Lufthafen" (PDF) vs. "Alter Raumhafen" (adventures) – same place?
+- [ ] **Moebbels / Möbbels / Möppels**: spelling; kids Friedel, Edda, Lotti, Kuno, Mina, Püppi vs. "Emma Moebbels (4)" in the short version.
+- [ ] **Alma**: "Professorin Alma Ludwig Humbo" vs. "Alma Kranz" vs. "Ärztin Alma" – one person?
+- [ ] **Founder of the Schwarzer Rüppelgurt**: "Lisa" (adventure 13) vs. "gegründet von einer KI" (`rules/charaktererstellung-rueppelgurt.md`).
+- [ ] **Wilem**: officer "Wilem Raich" (12), old time-traveller "Soldat Wilem aus Bromsal" (20) and the "Zephyr-Wilem-Erinnerungs-Tempel" – related?
+- [ ] **Zylle's pronouns** switch between er/sie in adventure 07 (dictionary uses "Gladiatorin").
+- [ ] **Edible ferns**: `kultur/kueche.md` says ferns are NOT edible (safety rule), but city specialities in `welt/geographie/mars.md` use Farnfladen, Farntaschen, Farnspitzen, Farnkraut.
+- [ ] **Flieder**: `fauna.md` "lamettaartig, zwitschernd" vs. adventure 08 "fleischfressende Raubspezies" (both now on the page).
+- [ ] **Ornithopter wings**: 2 vs. 4 wings in different texts.
+- [ ] **Bromsal temple windows**: adventure 11 names six windows ("Das erste Sehen" …), the temple material names six cycles ("Die Ferne Heimat" …); `material-grosser-tempel` labels the cycles as the temple in **Marsstadt**.
+- [ ] **Solan**: had Heinlein's hobby/secret/quest copy-pasted – removed; Solan needs her own hobby/secret/quest.

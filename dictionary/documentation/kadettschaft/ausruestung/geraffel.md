@@ -4,6 +4,37 @@
 
 ![grundausstattung.jpeg](_images/grundausstattung.jpeg)
 
+**Ausrüstung laut Schnellstarter** – Jeder Kadett erhält diese 18 Dinge:
+
+*Grundausrüstung*
+
+1. **Strämmling** – Unterbekleidung, die dafür sorgt, dass das gesamte Fell eng am Körper anliegt. Der Schwanz wird in einem Hosenbein untergebracht und ist unter dem Anzug kaum sichtbar.
+2. **Kadettenanzug** – Robuster Anzug zum Schutz vor Staub, Kälte, Hitze und gefährlicher Umgebung; ausserhalb gesicherter Bereiche Pflicht. Er hat keine Taschen, sondern **Knubbrast-Felder** zum Befestigen kleiner Ausrüstung. Der Atemfilter sitzt mittig im Kragen und lässt sich austauschen (→ [Anzüge](anzuege.md)).
+3. **Helm** – Einfacher Methanglashelm als Sicht- und Basisschutz vor Staub, Splittern und Dreck. Ohne Kommunikationssystem (→ [Helme](helme.md)).
+4. **Bromometer** – Misst den Bromwert der Umgebung und warnt bei gefährlichen Werten, vergleichbar mit einem Strahlungsmessgerät.
+
+*Persönliche Ausrüstung und Alltagsgegenstände*
+
+5. **Gürtel** – Brauner Gewebegürtel mit eingefassten Kanten und rechteckiger, matter Silberschnalle; abnehmbare Taschen werden aufgefädelt.
+6. **Kreuztragegestell** – Zwei Schultergurte, vorn senkrecht, hinten gekreuzt und flach vernäht; ein waagerechter Brustgurt hält sie vorn zusammen. Der Gürtel wird durch vier Stoffschlaufen geführt und bleibt herausnehmbar. Verteilt die Last schwerer Gürtelausrüstung auf die Schultern.
+7. **Tornister** – Für alles, was nicht dauerhaft am Anzug befestigt ist.
+8. **Feldflasche** – Für Trinkwasser oder eine Notmischung.
+9. **Taschenmesser** – Der „Alltagsretter“ zum Schneiden, Hebeln und für kleine Reparaturen. Marke Echsenschupp.
+10. **Nordweiser** – Das marsische Gegenstück zum Kompass.
+11. **Lunchbox** – Für die Tagesration – und kleine Fundstücke.
+12. **ID-Karte / Kadettenausweis** – Identifikation, Zugangskontrolle, Pflicht.
+13. **Vorhängeschloss** – Für den Spind im Kadetten-Container.
+
+*Notfall- und Reparaturausrüstung*
+
+14. **FlickFix** – Reparaturset für Anzug, Gurte und Ausrüstung: Dichtband, Knubbrast-Reparaturbänder, Notclips.
+15. **FilterFix** – Kleine Dose Aktivkohle, um einen verstopften Filter einmalig notdürftig neu zu befüllen. Ersetzt keinen Filterwechsel.
+16. **Erste-Hilfe-Grundset** – 1× Binde, 1× Brandwundauflage, einige Pflaster.
+17. **Kurbeltaschenlampe** – Licht ohne Batterie, Energie per Handkurbel.
+18. **Decke** – Wärme- und Notdecke; auch Unterlage oder Hilfe bei Schock.
+
+Die folgenden Einträge beschreiben weiteres Geraffel, das im Lager zu finden ist.
+
 ## 1. 🧭 Nordweiser
 
 Ein Mars-kompass, der magnetisch zum Kuppelpol zeigt. Summt leicht, wenn man in die richtige Richtung schaut.
@@ -105,3 +136,24 @@ Ein leichter, grauer Überwurf gegen Wind und Sand. Hat eingebaute Kapuze und re
 ## 18. Feldtasche "Fliederflug"
 
 ![Echsenschüppler](_images/geraffel/feldtasche-flieder-flug.jpg)
+
+## Werkzeuge der Mechaniker
+
+Wer Mechaniker Kelv im HR-Port hilft, muss die marsischen Werkzeugnamen kennen – oder raten (KL-Probe). Bringt man das falsche, flucht Kelv wild gestikulierend.
+
+* **Graffelsäge** – am liebsten „die mit dem roten Griff“.
+* **Schraubelle** – in verschiedenen Grössen, z. B. Grösse 12.
+* **Bellschlürre**
+* **Bolzenhobel**
+* **Kleiner Gniffel**
+* **Pfrundratze**
+* **Farnsäge** – zum Schlagen von Farnholz; auf dem Kropp-Hof gibt es nur eine einzige.
+
+## Weiteres Geraffel aus den Abenteuern
+
+* **Funkkiste (modifiziert)** – Runder hat eine am Donnerbalken versteckt.
+* **Taschenfunken** – kleine Funkgeräte der Kadetten, die man heimlich im Werkraum für Elektrowaffen auflädt.
+* **Morse-Funkgerät** – bekommt jeder Kadett im Gross-WEL (dazu ein Handout mit dem Morsealphabet, → [Kommunikation](../../kultur/kommunikation.md)).
+* **V5-Akku** – alter Akkutyp, den die KI Hal dringend braucht.
+* **Rauchwedel** – besänftigt Brumsen; kann aber den Atemfilter verstopfen.
+* **Plasmastab, Allempfänger, Nachtigallerator** – siehe [Verschiedenes](../../technik/verschiedenes.md).

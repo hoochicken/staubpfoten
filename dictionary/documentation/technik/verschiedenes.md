@@ -36,6 +36,20 @@ Besonderheit:
 
 * verwackelt die Atome eines Gegenstands, mit dem er Kontakt hat => der Gegenstand wird unsichtbar
 * basiert auf Unwahrscheinlichkeits-Technologie
+* brummt leise – wie ein schnarchender Vogel; ausbaubar (verboten!), sein Hydrauliktank enthält Maschinenöl
+* **Umgebauter Nachtigallerator (Zeitmaschine):** ein Auge mit drei Ringen (die drei Dimensionen), das sich in die vierte Dimension auffalten kann. Ineinander rotierende Metallringe, in der Mitte ein einzelnes Auge aus kaltem Licht. Das Gerät ist eine **Zeitmaschine, aber keine Ortsmaschine** – man muss immer selbst irgendwohin laufen. Camilla reist damit durch die Zeit (→ [Zeitreisende](../npc/sonstige.md#zeitreisende)).
+
+## Plasmastab
+
+Stab, mit dem KI per Plasmastoss „gestunnt“ werden. Plasmastösse können die Erinnerungen einer KI auslöschen. Im WEL werden eingesammelte KI zum Plasmastab-Training verwendet – selbst Lyra-7 wird dabei plasmiert.
+
+## Allempfänger
+
+Ein Empfangsgerät, mit dem man (verbotenerweise) alle Frequenzen abhören kann – so erfahren die Kadetten etwa, dass der Ganymed verloren ist.
+
+## Die Liste
+
+Eine 2D-Liste in einem 3D-Rahmen mit Griff, eingraviert: „Zu erledigende Aufgabe(n) zu gewünschten Zustand“ (→ [Zeitreisende](../npc/sonstige.md#zeitreisende)).
 
 ## Unwahrscheinlichkeits-Bombe
 

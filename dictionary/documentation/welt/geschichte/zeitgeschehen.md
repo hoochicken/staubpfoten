@@ -64,6 +64,20 @@ Der Marsianische Zephyr fingiert einen terranen? Angriff auf den Mars. Im weiter
 
 
 
+## 2037 Gründung des Schwarzen Rüppelgurts
+
+Am 1. Siebtmonat 2037 gründet Lisa den [Schwarzen Rüppelgurt](../../npc/sonstige.md#schwarzer-ruppelgurt), den geheimen Widerstand der Kinder und Jugendlichen.
+
+## 2045 Kampagne der Kadetten in Bromsal
+
+Ereignisse der [Hauptkampagne](../../abenteuer/kampagne.md), in die die Kadetten verwickelt werden:
+
+* KI werden aus den Haushalten abgeholt; Behinderte kommen ins [Speziallager](../bromsal/wel.md#das-speziallager).
+* Sturm auf die [PFA Bromsal](../bromsal/bromsal.md#pfa-bromsal) (Befehl Nr. 47-PFA) – die Anlage wird zerstört.
+* Luftangriff auf Bromsal; der [Tempel](../bromsal/bromsal.md#der-tempel-von-bromsal) wird bis auf die Apsiswand zerstört.
+* Die Robotergesetze werden durch TÖLVA aufgehoben.
+* Der Fernunterhalt meldet den Tod des Marsianischen Zephyrs – und kurz darauf, er lebe und verkünde den Totalen Volkssturm. (Für den Meister: [Das Ende des Zephyrs](../../npc/politiker.md#fur-den-meister-das-ende-des-zephyrs).)
+
 ## 2045 Kriegsende "dank" UW-Bombe
 
 Die Barben möchten den Krieg beenden. Während der Mars schon ergeben har, kämpfen seine Verbünderen, die Plutonier, immer weiter. Aus Verzweiflung und Neugier greifen sie den Pluto mit einer neu entwickelten Bombe an, die auf der sog. Unwahrscheinlichkeits-Technologie beruht. Dabei wird erneut ein Riss zu der Dimension Gottes erzeugt, diesmal aber so gross, dass einige kleine Splitter, aber auch eine riesige Scherbe Gottes in das Sonnensystem stürzt.

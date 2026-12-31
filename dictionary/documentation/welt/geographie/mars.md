@@ -75,6 +75,26 @@ Marsstadt ist die plantare Hauptstadt des Mars
 - Ein riesiger visueller(!) Fernunterhalt zeigt plötzlich eine Ansprache des Marsianischen Zephyrs.
 
 
+**Sehenswürdigkeiten**
+
+* **Der Zephyrplatz** – Der grösste Platz des Mars. Hier finden Militärparaden, Ansprachen und Massenkundgebungen des Marsianischen Zephyrs statt. Riesige Fahnen und monumentale Statuen prägen das Bild.
+* **Der Zephyr-Wilem-Erinnerungs-Tempel** – Auf dem Platz davor steht ein Schnellfladen-Stand. Treffpunkt der Rüppelgürtler mit ihrer Kontaktperson Vroni (jeden Mittag um 12.00 Uhr).
+* **Das Planetoformamt** – Ein gewaltiger Gebäudekomplex, in dem die Planetoformanlagen des Mars überwacht und gesteuert werden. Tausende Ingenieure, Beamte und KI arbeiten hier Tag und Nacht, damit der Mars bewohnbar bleibt.
+* **Die Halle der Ahnen** – Der grösste Tempel Marsstadts. Seine farbigen Fenster erzählen die Geschichte der ersten Siedler, von Lyra-7 und der Entstehung der marsischen Kultur (→ [Glauben](../../kultur/glauben.md)). Viele Besucher suchen hier Trost oder Orientierung.
+* **Der Grosse LT-Knoten** – Der grösste Bahnhof des Mars. Dutzende Lasttransportzüge fahren gleichzeitig ein und aus, Menschenmassen strömen über die Bahnsteige, und Hebrobotos verladen ununterbrochen Waren, Fahrzeuge und Versorgungsgüter.
+* **Die Zephyr-Kuppel** – Ein riesiger Kuppelbau mit Regierungsgebäuden, Kasernen und Verwaltungsstellen; das ganze Viertel ist streng bewacht und gilt als politisches Machtzentrum des Mars. Tief darunter, unter dem Reichsgebäude, liegt der [Zephyr-Bunker](zephyr-bunker.md).
+* **Der Grosse Farnpark** – Eine weitläufige künstliche Parkanlage mit meterhohen Farnen, kleinen Wasserläufen und Spazierwegen, in der viele für einen Moment den Lärm der Hauptstadt vergessen. Unter dem Park verlaufen alte Versorgungstunnel, die der [Schwarze Rüppelgurt](../../npc/sonstige.md#schwarzer-ruppelgurt) als geheime Wege nutzt.
+
+**Vronis Wohnbleibe** – Eine kleine Wohnbleibe in einem dicht bebauten Viertel. Die Räume sind eng, warm und vollkommen überfüllt; auf Regalen, Fensterbrettern und sogar dem Boden stehen zahllose Dinge.
+
+* **Eingangsraum:** Mäntel, Taschen und viel zu viele Schuhe; an der Wand hängen drei Strassenschilder.
+* **Wohnraum:** Abgewetzte Sitzlinge, mehrere Helme, Decken auf dem Boden.
+* **Küche:** Klein und erstaunlich gut ausgestattet. Etwa 20 offene Konservendosen, alle mit kleinen Zetteln: „Noch gut.“ Im Besteckkasten liegen ungefähr vierzig verschiedene Gabeln; keine passt zu einer anderen.
+* **Schlafraum:** Alkoven unter der Dachschräge, Bilder und Erinnerungsstücke an den Wänden – darunter das Bild eines roten Katers mit riesigen Augen („Das ist privat.“).
+* Mindestens ein Charakter findet hier einen Gegenstand wieder, den er seit Monaten vermisst.
+
+Bewohner und Begegnungen in Marsstadt: siehe [Zivilisten](../../npc/zivilisten.md#marsstadt).
+
 ### Karlsstille
 
 Karlsstille wirkt ordentlich, ruhig und beinahe ein wenig zu aufgeräumt. Zwischen breiten Straßen und Verwaltungsgebäuden eilen Beamte mit Akten und Taschen umher.

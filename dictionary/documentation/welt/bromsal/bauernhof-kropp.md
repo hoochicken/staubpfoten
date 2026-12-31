@@ -17,6 +17,20 @@ Es ist ein aus Blechteilen zusammengeschweißter Bauernhof mit rötlicher Schutz
 
 Hier wird gemeinsam gegessen, geredet und gefeiert. Gerade nach aufregenden Ereignissen bietet das Haus einen deutlichen Kontrast zum WEL und zu den militärischen Anlagen.
 
+**Gebäude des Hofes** (Karte im Schnellstarter):
+
+* **Hauptbleibe** – gemütliches Kuppelhaus aus Lehmziegeln und Metallplatten.
+* **Plötzen-Stall** – feucht, weich ausgelegt, mit neugierigen Plötzen. Später kommen drei lange Metallhallen als Ställe dazu.
+* **Hutzen-Stall** – dunkel und ruhig, mit vielen kleinen Nischen.
+* **Lager** – Säcke mit Futter, Werkzeug, Ersatzteilen und Vorräten; Lagerhallen mit quietschenden Türen, Grundheu, Trockenfutter und Ersatzteilen für HRs.
+* **Echsenschupp-Stall** – warmer Steinbau mit Sandboden und Kuhlen. Hier legen die Echsenschupps ihren Laich, den Makerlaken gern stehlen.
+* **Feuerstelle** – Steinkreis mit grauer Asche und verrussten Töpfen.
+* **Maschinenunterstand** – einfaches Wellblechdach für die HRs.
+* **Mehlerei** – hier wird der Plötzendung verarbeitet.
+* **Pilzhügel** – grosse aufgeschichtete Hügel für die Pilzernte (siehe unten).
+
+Der Hof liegt ausserhalb der Siedlung, zwischen flachen Staubfeldern und niedrigen Felsrücken. Seit Bauer Kropp eingezogen wurde, wirkt alles still und unvollständig; der Wind treibt roten Sand über Dächer und Hofplatz.
+
 ## Hofplatz
 
 Vor dem Wohnhaus liegt der eigentliche **Hofplatz**. Hier treffen sich Bewohner, Besucher und Arbeiter.
@@ -51,6 +65,12 @@ Eine Plötze kann dabei durchaus einmal mitten auf dem Weg liegen und sich weige
 
 Ein flacher Krater mit grün-grauen Futterstreifen. Die Plötzen sind plump, mit schimmernden Häuten in Violett, Beige oder Hellblau. Ihr Sekret tropft n tiefe Auffangschalen aus gebürstetem Stahl. In der Ferne stehen Windtürme, die surren wie Insekten.
 
+## Pilzernte
+
+Einmal im Jahr steht die grosse Pilzernte an – und sie dauert mehrere Tage. Die violetten, schlabbrigen Pilze wachsen an grossen aufgeschichteten Hügeln. Angeseilt schneidet man sie aus der Wand, schrubbt sie sauber, lässt sie im Korb herunter und lagert sie in der Lagerhalle ein.
+
+**Vorkommnisse:** Ein Kadett rutscht beim Klettern ab – Rettungsaktion! Ein Teil der Ernte ist von dunklem Schimmel befallen, der schnell ist und auch den Anzug befallen kann – ernten oder nicht? Eine verbotene Hof-KI hilft heimlich mit der Seilwinde – eine moralische Entscheidung.
+
 ## Werkzeuge und Maschinen
 
 Auf dem Hof finden sich zahlreiche Werkzeuge und landwirtschaftliche Geräte. Vieles wird repariert, solange es noch irgendwie funktioniert.
@@ -67,11 +87,15 @@ Der Hof benötigt **Farnholz** als Brennmaterial. Die Kadetten werden deshalb ge
 
 Das ist allerdings keine völlig ungefährliche Arbeit. Im Farnholz können Bromblasen oder aggressive Kleintiere verborgen sein. Auch umgestürzte Farnriesen können den Weg versperren.
 
+Die einzige funktionierende **Farnsäge** des Hofes ist irgendwann kaputt („Wir haben seit Wochen Probleme mit der Säge, ausgerechnet jetzt ganz kaputt!“). Ersatz gibt es vielleicht beim verfeindeten Nachbarbauern **Atlas** – wenn man ihn nicht fragt.
+
 ## Vilma Kropp
 
 **Vilma Kropp** gehört zur Familie des Hofes. Sie ist lebhaft und taucht gerne genau dann auf, wenn eigentlich gerade niemand Zeit für sie hat.
 
 In einer der Geschichten rennt sie den Kadetten entgegen und erzählt aufgeregt von der bevorstehenden Trauerfeier.
+
+Später ist Vilma schwerhörig – und erzählt allen, der MZ habe geheiratet, statt zu sterben.
 
 Ihre direkte und etwas ungefilterte Art macht sie zu einer guten Informationsquelle – auch wenn man manchmal erst herausfinden muss, was davon tatsächlich wichtig ist.
 
@@ -95,6 +119,10 @@ Hinter seiner miesepetrigen Fassade steckt allerdings ein zuverlässiger und hil
 
 **Typischer Satz:**
 „Na wunderbar. Genau das hat mir heute noch gefehlt.“
+
+**Eingezogen und zurück:** Im Krieg wird Bauer Kropp eingezogen; der Hof wirkt ohne ihn still und unvollständig. Bei einer Plötzengeburt muss er trotzdem geholt werden – und beschimpft die Kadetten. Gegen Kriegsende ist er zurück.
+
+**Die „Trauerfeier für den MZ“:** Als der Fernunterhalt meldet, der Marsianische Zephyr sei tot („Im Kampf gegen den Attentäter gestorben“), schmückt Kropp den Hof. Alle 30 Minuten läuft die Meldung, und jedes Mal fängt Kropp an zu „weinen“ – es ist eher ein Lachen. Die Kadetten sollen Pfannkuchen für alle backen, ein Feuer brennt, und Jorek Vann hat aus den zerbrochenen Tempelfenstern ein Farbenspiel gebaut. Dafür braucht es dringend Farnholz. (Später meldet eine andere Nachricht: „Der Marsianische Zephyr lebt … und verkündet den Totalen Volkssturm.“)
 
 ## Der Farnholzschopf
 

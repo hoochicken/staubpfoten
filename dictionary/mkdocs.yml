@@ -144,8 +144,81 @@ nav:
       - Vehikel: technik/vehikel.md
       - Baumschiffe: technik/baumschiffe.md
       - Verschiedenes: technik/verschiedenes.md
-      - Medizin: technik/medizin.md
       - Entkörperung: technik/entkoerperung.md
+
+  - "⛑️ Medizin":
+    - Übersicht: medizin/index.md
+    - Krankheiten: medizin/krankheiten.md
+    - Anatomie:
+      - "Atmung & Herz":
+        - Atmung: medizin/anatomie/atmung-herz/atmung.md
+        - "Gefässe, Herz, Kreislauf": medizin/anatomie/atmung-herz/blut-gefaesse-herz-kreislauf.md
+        - "Skelett, Muskulatur, Gelenke": medizin/anatomie/atmung-herz/skelett-muskulatur-gelenke.md
+        - Lernfragen: medizin/anatomie/atmung-herz/fragen.md
+      - Bauchorgane:
+        - "Leber, Galle, Bauchspeicheldrüse": medizin/anatomie/bauchorgane/leber-galle.md
+        - "Niere & Harnblase": medizin/anatomie/bauchorgane/niere-harnblase.md
+        - Verdauung: medizin/anatomie/bauchorgane/verdauung.md
+      - "Blut, Gefässe, Kreislauf":
+        - Blut: medizin/anatomie/blut-gefaesse-herz-kreislauf/blut.md
+        - Blutgefässe: medizin/anatomie/blut-gefaesse-herz-kreislauf/blutgefaesse.md
+        - Herz: medizin/anatomie/blut-gefaesse-herz-kreislauf/herz.md
+        - Kreislaufsysteme: medizin/anatomie/blut-gefaesse-herz-kreislauf/kreislaufsysteme.md
+      - "Gehirn & Nervensystem":
+        - Gehirn: medizin/anatomie/gehirn-nervensystem/gehirn.md
+        - Vegetatives Nervensystem: medizin/anatomie/gehirn-nervensystem/nervensystem.md
+        - Nervensysteme: medizin/anatomie/gehirn-nervensystem/sympatikus-parasympatikus.md
+    - Erste Hilfe:
+      - Aufbau: medizin/erste-hilfe/intro/00-aufbau.md
+      - Intro:
+        - "Erste Hilfe – Definition": medizin/erste-hilfe/intro/00-erste-hilfe.md
+        - Notfallregeln: medizin/erste-hilfe/intro/00-notfallregeln.md
+        - Sichern: medizin/erste-hilfe/intro/01-sichern.md
+        - Betreuung: medizin/erste-hilfe/intro/06-betreuung.md
+      - Grundbegriffe:
+        - Notfallbild: medizin/erste-hilfe/01-grundbegriffe/01-notfallbild.md
+        - "Notfallbilder – Übersicht": medizin/erste-hilfe/01-grundbegriffe/notfallbilder-medien-bare.md
+        - ABCDE-Schema: medizin/erste-hilfe/01-grundbegriffe/02-abcde-schema.md
+        - Notfallregeln: medizin/erste-hilfe/01-grundbegriffe/03-notfall-regeln.md
+        - Vitalparameter: medizin/erste-hilfe/01-grundbegriffe/vitalparameter.md
+        - Schock: medizin/erste-hilfe/01-grundbegriffe/schock.md
+        - Schocklage: medizin/erste-hilfe/01-grundbegriffe/schocklage.md
+        - Wundarten: medizin/erste-hilfe/01-grundbegriffe/wundarten.md
+      - Basis:
+        - Stabile Seitenlage: medizin/erste-hilfe/02-basis/01-stabile-seitenlage.md
+        - Druckverband: medizin/erste-hilfe/02-basis/06-druckverband.md
+        - Amputation: medizin/erste-hilfe/02-basis/amputation.md
+        - Asthma bronchiale: medizin/erste-hilfe/02-basis/asthma.md
+        - Fremdkörper in Wunde: medizin/erste-hilfe/02-basis/fremdkoerper-in-wunde.md
+        - Herzinfarkt: medizin/erste-hilfe/02-basis/herzinfarkt.md
+        - Nasenbluten: medizin/erste-hilfe/02-basis/nasenbluten.md
+        - Schlaganfall: medizin/erste-hilfe/02-basis/schlaganfall.md
+      - Spezial:
+        - "Diabetes / Unterzucker": medizin/erste-hilfe/03-spezial/diabetes-unterzucker.md
+        - Erfrierung: medizin/erste-hilfe/03-spezial/erfrierung.md
+        - "Fremdkörper in Luft-/Speiseröhre": medizin/erste-hilfe/03-spezial/fremdkoerper-in-luftroehe-speiseroehre.md
+        - Hitzeerschöpfung: medizin/erste-hilfe/03-spezial/hitzeerschoepfung.md
+        - Hitzeschlag: medizin/erste-hilfe/03-spezial/hitzeschlag.md
+        - Insektenstich im Rachenraum: medizin/erste-hilfe/03-spezial/insektenstich-im-rachenraum.md
+        - Krampfanfall: medizin/erste-hilfe/03-spezial/krampfanfall.md
+        - Sonnenstich: medizin/erste-hilfe/03-spezial/sonnenenstich.md
+        - Stromunfall: medizin/erste-hilfe/03-spezial/stromunfall.md
+        - Unterkühlung: medizin/erste-hilfe/03-spezial/unterkuehlung.md
+        - "Verätzung – Atemwege": medizin/erste-hilfe/03-spezial/veraetzung-atemweg.md
+        - "Verätzung – Auge": medizin/erste-hilfe/03-spezial/veraetzung-auge.md
+        - "Verätzung – Haut": medizin/erste-hilfe/03-spezial/veraetzung-haut.md
+        - Verbrennung: medizin/erste-hilfe/03-spezial/verbrennung.md
+        - Vergiftung: medizin/erste-hilfe/03-spezial/vergiftung.md
+      - Sanitäter-Zusatz:
+        - Lagerung nach Notfallbild: medizin/erste-hilfe/04-sani-zusatz/_misc.md
+        - Atemwegsverlegung: medizin/erste-hilfe/04-sani-zusatz/atemwegsverlegung.md
+        - Bauchverletzung: medizin/erste-hilfe/04-sani-zusatz/bauchverletzung.md
+        - Beinbruch: medizin/erste-hilfe/04-sani-zusatz/beinbruch.md
+        - Fremdkörper im Auge: medizin/erste-hilfe/04-sani-zusatz/fremdkoerper-im-auge.md
+        - Pneumothorax: medizin/erste-hilfe/04-sani-zusatz/pneumothorax.md
+        - "Schwanzbruch (Marser)": medizin/erste-hilfe/04-sani-zusatz/schwanzbruch.md
+        - Temperatur regeln: medizin/erste-hilfe/04-sani-zusatz/temperatur-regeln.md
+        - Wirbelsäulenverletzung: medizin/erste-hilfe/04-sani-zusatz/wirbelsaeulenverletzung.md
 
   - "🧑‍🌾 NPCs":
     - Wehrerziehungslager: npc/wehrerziehungslager.md
